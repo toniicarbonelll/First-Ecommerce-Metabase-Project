@@ -1,0 +1,16 @@
+Campaign Name,Campaign ID,Campaign Status,Campaign Daily Budget,Campaign Start Date,Campaign End Date,Targeting Type,Impressions,Clicks,Click-Thru Rate (CTR),Cost Per Click (CPC),Spend,7 Day Total Sales,Total Advertising Cost of Sales (ACoS) ,Total Return on Advertising Spend (RoAS),7 Day Total Orders (#),7 Day Total Units (#),7 Day Conversion Rate,7 Day Advertised SKU Sales,7 Day Other SKU Sales
+LUM | SP | Velvet Matte Lipstick | Exact,C1000001,enabled,$20.00,2025-01-01,--,Manual,112400,3820,3.40%,$0.62,"$2,368.40","$2,867.68",82.59%,1.21,148,162,3.87%,"$2,525.50",$342.18
+LUM | SP | Velvet Matte Lipstick | Broad,C1000002,enabled,$15.00,2025-01-01,--,Manual,84100,2410,2.87%,$0.54,"$1,301.40","$1,655.47",78.61%,1.27,82,83,3.40%,"$1,517.34",$138.13
+LUM | SP | Velvet Matte Lipstick | Auto,C1000003,enabled,$12.00,2025-01-01,--,Auto,96200,2840,2.95%,$0.48,"$1,363.20","$1,858.59",73.35%,1.36,96,97,3.38%,"$1,766.19",$92.40
+LUM | SP | Glow Serum | Exact,C1000004,enabled,$25.00,2025-01-01,--,Manual,78400,2180,2.78%,$1.04,"$2,267.20","$3,970.39",57.10%,1.75,102,115,4.68%,"$3,730.14",$240.25
+LUM | SP | Glow Serum | Auto,C1000005,enabled,$18.00,2025-01-01,--,Auto,82100,2040,2.48%,$0.92,"$1,876.80","$3,983.00",47.12%,2.12,88,99,4.31%,"$3,761.75",$221.25
+LUM | SP | Hydra-Plump Foundation | Exact,C1000006,enabled,$30.00,2025-01-01,--,Manual,124800,3940,3.16%,$0.86,"$3,388.40","$6,178.62",54.84%,1.82,164,174,4.16%,"$5,338.73",$839.89
+LUM | SP | Hydra-Plump Foundation | Broad,C1000007,enabled,$20.00,2025-01-01,--,Manual,98400,2820,2.87%,$0.74,"$2,086.80","$3,774.41",55.29%,1.81,104,122,3.69%,"$3,230.51",$543.90
+LUM | SP | Hydra-Plump Foundation | Auto,C1000008,enabled,$18.00,2025-01-01,--,Auto,108200,3140,2.90%,$0.68,"$2,135.20","$4,326.61",49.35%,2.03,118,119,3.76%,"$4,017.39",$309.22
+LUM | SP | Vitamin C Serum | Exact,C1000009,enabled,$22.00,2025-01-01,--,Manual,72100,2140,2.97%,$1.08,"$2,311.20","$4,520.53",51.13%,1.96,96,100,4.49%,"$4,139.65",$380.88
+LUM | SP | Vitamin C Serum | Auto,C1000010,enabled,$15.00,2025-01-01,--,Auto,68400,1840,2.69%,$0.94,"$1,729.60","$3,838.96",45.05%,2.22,78,97,4.24%,"$3,410.20",$428.76
+LUM | SP | Eye Products | Exact,C1000011,enabled,$18.00,2025-01-01,--,Manual,84100,2480,2.95%,$0.66,"$1,636.80","$1,707.20",95.88%,1.04,94,112,3.79%,"$1,529.02",$178.18
+LUM | SP | Eye Products | Auto,C1000012,enabled,$12.00,2025-01-01,--,Auto,78200,2140,2.74%,$0.58,"$1,241.20","$1,247.51",99.49%,1.01,76,77,3.55%,"$1,155.40",$92.11
+LUM | SP | Skincare Bundle | Exact,C1000013,enabled,$28.00,2025-01-01,--,Manual,104200,3240,3.11%,$0.98,"$3,175.20","$6,230.13",50.97%,1.96,134,161,4.14%,"$5,732.51",$497.62
+LUM | SP | Brow Define Pencil | Exact,C1000014,enabled,$14.00,2025-01-01,--,Manual,58400,1820,3.12%,$0.58,"$1,055.60","$1,001.07",105.45%,0.95,62,72,3.41%,$922.98,$78.09
+LUM | SP | Spring Sale | Exact,C1000015,paused,$20.00,2025-01-01,--,Manual,42100,1240,2.95%,$0.74,$917.60,"$1,175.88",78.04%,1.28,42,52,3.39%,"$1,094.72",$81.16

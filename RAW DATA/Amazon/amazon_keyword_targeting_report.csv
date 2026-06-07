@@ -1,0 +1,86 @@
+Portfolio name,Campaign name,Ad group name,Keyword / Target,Match type,State,Bid (EUR),Impressions,Clicks,CTR (%),Spend (EUR),CPC (EUR),Orders,Sales (EUR),ACoS (%),ROAS,CVR (%),Search term impression share (%),Search term impression rank,Top-of-search IS (%)
+Core Products,SP – Exact – Hero SKUs,Hero SKUs – Exact,wireless noise cancelling headphones,EXACT,Enabled,1.42,28420,486,1.71,682.40,1.40,58,4872.00,14.01,7.14,11.93,18.40,2,22.10
+Core Products,SP – Exact – Hero SKUs,Hero SKUs – Exact,bluetooth headphones over ear,EXACT,Enabled,1.38,18640,312,1.67,421.20,1.35,38,3192.00,13.19,7.58,12.18,14.20,3,16.80
+Core Products,SP – Exact – Hero SKUs,Hero SKUs – Exact,noise cancelling headphones,EXACT,Enabled,1.44,14280,248,1.74,338.40,1.36,32,2688.00,12.59,7.94,12.90,9.80,4,11.40
+Core Products,SP – Exact – Hero SKUs,Hero SKUs – Exact,over ear headphones wireless,EXACT,Enabled,1.30,10840,184,1.70,244.80,1.33,22,1848.00,13.25,7.55,11.96,11.20,4,13.40
+Core Products,SP – Exact – Hero SKUs,Hero SKUs – Exact,headphones noise cancelling bluetooth,EXACT,Enabled,1.36,9420,162,1.72,216.00,1.33,20,1680.00,12.86,7.78,12.35,10.40,4,12.60
+Core Products,SP – Exact – Hero SKUs,Hero SKUs – Exact,premium wireless headphones,EXACT,Enabled,1.28,7840,134,1.71,176.00,1.31,16,1344.00,13.10,7.64,11.94,8.60,5,10.20
+Core Products,SP – Exact – Hero SKUs,Hero SKUs – Exact,anc headphones over ear,EXACT,Enabled,1.32,6420,112,1.74,146.40,1.31,14,1176.00,12.45,8.03,12.50,12.40,3,14.80
+Core Products,SP – Exact – Hero SKUs,Hero SKUs – Exact,foldable noise cancelling headphones,EXACT,Paused,1.20,2840,38,1.34,49.60,1.31,4,336.00,14.76,6.77,10.53,6.20,7,7.40
+Core Products,SP – Phrase – Hero SKUs,Hero SKUs – Phrase,noise cancelling headphones,PHRASE,Enabled,1.32,22840,368,1.61,476.00,1.29,44,3696.00,12.88,7.76,11.96,7.40,5,9.20
+Core Products,SP – Phrase – Hero SKUs,Hero SKUs – Phrase,bluetooth headphones,PHRASE,Enabled,1.28,18420,284,1.54,362.40,1.28,34,2856.00,12.69,7.88,11.97,5.80,6,7.40
+Core Products,SP – Phrase – Hero SKUs,Hero SKUs – Phrase,wireless headphones over ear,PHRASE,Enabled,1.24,14280,228,1.60,290.40,1.27,28,2352.00,12.35,8.10,12.28,8.20,5,10.00
+Core Products,SP – Phrase – Hero SKUs,Hero SKUs – Phrase,over ear headphones,PHRASE,Enabled,1.20,10840,168,1.55,212.00,1.26,20,1680.00,12.62,7.92,11.90,6.40,6,8.00
+Core Products,SP – Phrase – Hero SKUs,Hero SKUs – Phrase,headphones for work,PHRASE,Enabled,1.18,8420,138,1.64,174.40,1.26,16,1344.00,12.98,7.71,11.59,9.60,4,11.80
+Core Products,SP – Phrase – Hero SKUs,Hero SKUs – Phrase,noise cancelling headset,PHRASE,Enabled,1.22,6840,112,1.64,140.80,1.26,12,1008.00,13.97,7.16,10.71,7.80,5,9.40
+Core Products,SP – Phrase – Hero SKUs,Hero SKUs – Phrase,headphones with microphone,PHRASE,Enabled,1.16,5420,86,1.59,107.20,1.25,10,840.00,12.76,7.84,11.63,5.20,7,6.60
+Core Products,SP – Phrase – Hero SKUs,Hero SKUs – Phrase,comfortable headphones,PHRASE,Enabled,1.14,4280,62,1.45,77.20,1.25,6,504.00,15.32,6.53,9.68,4.40,8,5.40
+Core Products,SP – Phrase – Hero SKUs,Hero SKUs – Phrase,headphones long battery,PHRASE,Paused,1.10,2840,38,1.34,47.20,1.24,4,336.00,14.05,7.12,10.53,3.80,9,4.60
+Core Products,SP – Broad – Discovery,Discovery – Broad,wireless headphones,BROAD,Enabled,0.94,48420,468,0.97,432.00,0.92,36,3024.00,14.29,7.00,7.69,3.20,9,4.00
+Core Products,SP – Broad – Discovery,Discovery – Broad,noise cancelling headphones,BROAD,Enabled,0.92,38420,368,0.96,336.00,0.91,28,2352.00,14.29,7.00,7.61,2.80,10,3.40
+Core Products,SP – Broad – Discovery,Discovery – Broad,bluetooth headphones,BROAD,Enabled,0.90,42840,384,0.90,344.00,0.90,26,2184.00,15.76,6.35,6.77,2.60,11,3.20
+Core Products,SP – Broad – Discovery,Discovery – Broad,over ear headphones,BROAD,Enabled,0.88,28420,248,0.87,220.00,0.89,18,1512.00,14.55,6.87,7.26,2.40,11,2.80
+Core Products,SP – Broad – Discovery,Discovery – Broad,headphones for office,BROAD,Enabled,0.86,18420,168,0.91,148.00,0.88,12,1008.00,14.68,6.81,7.14,3.80,8,4.60
+Core Products,SP – Broad – Discovery,Discovery – Broad,premium headphones,BROAD,Enabled,0.90,14280,128,0.90,114.40,0.89,10,840.00,13.62,7.34,7.81,4.20,8,5.20
+Core Products,SP – Broad – Discovery,Discovery – Broad,headphones travel,BROAD,Enabled,0.84,9420,78,0.83,68.00,0.87,4,336.00,20.24,4.94,5.13,2.20,12,2.60
+Core Products,SP – Broad – Discovery,Discovery – Broad,workout headphones,BROAD,Enabled,0.82,8420,62,0.74,52.80,0.85,2,168.00,31.43,3.18,3.23,1.80,13,2.20
+Core Products,SP – Broad – Discovery,Discovery – Broad,kids headphones,BROAD,Paused,0.80,12840,68,0.53,56.00,0.82,0,0.00,,0.00,0.00,1.20,15,1.40
+Core Products,SP – Broad – Discovery,Discovery – Broad,gaming headset,BROAD,Paused,0.80,22840,84,0.37,68.80,0.82,0,0.00,,0.00,0.00,0.80,18,0.80
+Core Products,SP – Auto – Hero SKUs,Hero SKUs – Auto,automatic targeting – close match,AUTO,Enabled,0.86,184200,2142,1.16,1812.00,0.85,188,15792.00,11.47,8.72,8.78,,,
+Core Products,SP – Auto – Hero SKUs,Hero SKUs – Auto,automatic targeting – loose match,AUTO,Enabled,0.72,228400,1842,0.81,1328.00,0.72,98,8232.00,16.14,6.20,5.32,,,
+Core Products,SP – Auto – Hero SKUs,Hero SKUs – Auto,automatic targeting – substitutes,AUTO,Enabled,0.78,68400,684,1.00,524.00,0.77,48,4032.00,13.00,7.69,7.02,,,
+Core Products,SP – Auto – Hero SKUs,Hero SKUs – Auto,automatic targeting – complements,AUTO,Enabled,0.68,42800,428,1.00,288.00,0.67,24,2016.00,14.29,7.00,5.61,,,
+Core Products,SP – ASIN Target – Competitors,Competitor ASIN Targeting,B07Q9MJKBV,TARGETING,Enabled,1.28,12840,148,1.15,184.20,1.24,12,1008.00,18.28,5.47,8.11,,,
+Core Products,SP – ASIN Target – Competitors,Competitor ASIN Targeting,B08HMWZBYW,TARGETING,Enabled,1.26,9420,108,1.15,132.80,1.23,8,672.00,19.76,5.06,7.41,,,
+Core Products,SP – ASIN Target – Competitors,Competitor ASIN Targeting,B09JNF8TW2,TARGETING,Enabled,1.24,7840,92,1.17,112.40,1.22,6,504.00,22.30,4.48,6.52,,,
+Core Products,SP – ASIN Target – Competitors,Competitor ASIN Targeting,B07YZQ14KX,TARGETING,Enabled,1.22,6420,78,1.21,94.40,1.21,6,504.00,18.73,5.34,7.69,,,
+Core Products,SP – ASIN Target – Competitors,Competitor ASIN Targeting,B08C4KY7YH,TARGETING,Enabled,1.20,4840,52,1.07,62.40,1.20,4,336.00,18.57,5.38,7.69,,,
+Core Products,SP – ASIN Target – Competitors,Competitor ASIN Targeting,B09XMD4284,TARGETING,Paused,1.18,2840,28,0.99,33.20,1.19,2,168.00,19.76,5.06,7.14,,,
+Core Products,SP – Category Target – Main,Category Targeting,Headphones & Earbuds (category),TARGETING,Enabled,0.88,18420,168,0.91,142.40,0.85,10,840.00,16.95,5.90,5.95,,,
+Core Products,SP – Category Target – Main,Category Targeting,Over-Ear Headphones (category),TARGETING,Enabled,0.86,12840,128,1.00,108.40,0.85,8,672.00,16.12,6.20,6.25,,,
+Core Products,SP – Category Target – Main,Category Targeting,Wireless Headphones (category),TARGETING,Enabled,0.84,9420,98,1.04,82.80,0.85,6,504.00,16.43,6.09,6.12,,,
+Brand Defence,SP – Exact – Brand KWs,Brand Keywords,brandname headphones,EXACT,Enabled,0.36,38420,984,2.56,344.40,0.35,84,7056.00,4.88,20.49,8.54,42.40,1,58.20
+Brand Defence,SP – Exact – Brand KWs,Brand Keywords,brandname wireless headphones,EXACT,Enabled,0.36,18640,484,2.60,169.40,0.35,42,3528.00,4.80,20.83,8.68,38.60,1,52.40
+Brand Defence,SP – Exact – Brand KWs,Brand Keywords,brandname noise cancelling,EXACT,Enabled,0.36,12840,312,2.43,109.20,0.35,28,2352.00,4.64,21.54,8.97,44.20,1,60.80
+Brand Defence,SP – Exact – Brand KWs,Brand Keywords,brandname headphones review,EXACT,Enabled,0.36,8420,184,2.19,64.40,0.35,14,1176.00,5.48,18.26,7.61,36.80,1,48.40
+Brand Defence,SP – Exact – Brand KWs,Brand Keywords,brandname over ear,EXACT,Enabled,0.35,6420,142,2.21,49.70,0.35,12,1008.00,4.93,20.28,8.45,40.20,1,54.60
+Brand Defence,SB – Brand – Search Results,Brand Headline,brandname headphones,EXACT,Enabled,1.18,84200,1242,1.48,1484.20,1.20,98,8232.00,18.03,5.55,7.89,,,
+Brand Defence,SB – Brand – Search Results,Brand Headline,brandname wireless,EXACT,Enabled,1.14,52840,842,1.59,984.20,1.17,68,5712.00,17.23,5.81,8.08,,,
+Brand Defence,SB – Brand – Search Results,Brand Headline,brandname anc headphones,EXACT,Enabled,1.12,38420,628,1.64,728.20,1.16,52,4368.00,16.68,6.00,8.28,,,
+Brand Defence,SB – Brand – Video,Brand Video,noise cancelling headphones,PHRASE,Enabled,0.94,184200,1042,0.57,972.20,0.93,72,6048.00,16.08,6.22,6.91,,,
+Brand Defence,SB – Brand – Video,Brand Video,wireless headphones premium,PHRASE,Enabled,0.92,142800,842,0.59,778.20,0.92,58,4872.00,15.98,6.26,6.89,,,
+Brand Defence,SB – Brand – Video,Brand Video,bluetooth headphones over ear,PHRASE,Enabled,0.90,98420,628,0.64,564.20,0.90,42,3528.00,15.99,6.25,6.69,,,
+Retargeting,SD – Retarget – View ASIN,ASIN Viewers – 30d,views remarketing – ASIN viewers,TARGETING,Enabled,0.80,684200,1284,0.19,984.20,0.77,82,5484.00,17.95,5.57,6.39,,,
+Retargeting,SD – Retarget – Competitor ASIN,Competitor ASIN Viewers,product pages – competitor ASINs,TARGETING,Enabled,0.84,284600,842,0.30,684.20,0.81,42,2484.00,27.54,3.63,4.99,,,
+Long Tail,SP – Exact – Long Tail,Long Tail Exact,noise cancelling headphones for open office,EXACT,Enabled,1.20,2840,62,2.18,72.40,1.17,6,504.00,14.37,6.96,9.68,24.60,2,28.40
+Long Tail,SP – Exact – Long Tail,Long Tail Exact,best headphones for video calls home office,EXACT,Enabled,1.18,1840,42,2.28,48.40,1.15,4,336.00,14.40,6.94,9.52,22.40,2,26.20
+Long Tail,SP – Exact – Long Tail,Long Tail Exact,wireless headphones long battery life over ear,EXACT,Enabled,1.16,1420,34,2.39,38.40,1.13,4,336.00,11.43,8.75,11.76,18.80,3,22.00
+Long Tail,SP – Exact – Long Tail,Long Tail Exact,premium noise cancelling headphones under 200,EXACT,Enabled,1.14,1280,28,2.19,31.20,1.11,2,168.00,18.57,5.38,7.14,16.40,3,19.20
+Long Tail,SP – Exact – Long Tail,Long Tail Exact,foldable bluetooth headphones travel,EXACT,Enabled,1.12,984,22,2.24,24.40,1.11,2,168.00,14.52,6.89,9.09,20.20,3,23.80
+Long Tail,SP – Exact – Long Tail,Long Tail Exact,headphones usb c connection laptop,EXACT,Enabled,1.10,842,18,2.14,19.80,1.10,2,168.00,11.79,8.48,11.11,14.60,4,17.20
+Long Tail,SP – Exact – Long Tail,Long Tail Exact,multipoint bluetooth headphones two devices,EXACT,Enabled,1.14,764,16,2.09,17.60,1.10,2,168.00,10.48,9.55,12.50,28.40,2,32.60
+Long Tail,SP – Phrase – Long Tail,Long Tail Phrase,headphones for remote work with microphone,PHRASE,Enabled,1.16,2420,52,2.15,58.40,1.12,6,504.00,11.59,8.63,11.54,18.40,3,21.80
+Long Tail,SP – Phrase – Long Tail,Long Tail Phrase,over ear headphones for long listening sessions,PHRASE,Enabled,1.12,1640,38,2.32,42.40,1.12,4,336.00,12.62,7.92,10.53,15.60,4,18.40
+Long Tail,SP – Phrase – Long Tail,Long Tail Phrase,bluetooth headphones multipoint connection,PHRASE,Enabled,1.14,1280,28,2.19,30.80,1.10,2,168.00,18.33,5.45,7.14,22.80,2,27.20
+New Launch,SP – Exact – New SKU A,New SKU A – Exact,wireless sport headphones,EXACT,Enabled,1.28,3840,62,1.61,78.40,1.26,4,336.00,23.33,4.29,6.45,6.40,8,7.60
+New Launch,SP – Exact – New SKU A,New SKU A – Exact,sweat proof headphones gym,EXACT,Enabled,1.26,2840,48,1.69,60.40,1.26,2,168.00,35.95,2.78,4.17,4.80,9,5.60
+New Launch,SP – Exact – New SKU A,New SKU A – Exact,sport headphones wireless,EXACT,Enabled,1.24,2420,42,1.74,52.40,1.25,2,168.00,31.19,3.21,4.76,5.60,8,6.60
+New Launch,SP – Exact – New SKU A,New SKU A – Exact,headphones for running iphone,EXACT,Enabled,1.22,1840,32,1.74,39.20,1.23,2,168.00,23.33,4.29,6.25,4.20,10,4.80
+New Launch,SP – Auto – New SKU A,New SKU A – Auto,automatic targeting – close match,AUTO,Enabled,0.78,42800,628,1.47,484.00,0.77,38,3192.00,15.16,6.60,6.05,,,
+New Launch,SP – Auto – New SKU A,New SKU A – Auto,automatic targeting – loose match,AUTO,Enabled,0.64,68400,542,0.79,340.00,0.63,14,1176.00,28.91,3.46,2.58,,,
+New Launch,SP – Auto – New SKU A,New SKU A – Auto,automatic targeting – substitutes,AUTO,Enabled,0.70,18420,228,1.24,158.40,0.70,10,840.00,18.86,5.30,4.39,,,
+Seasonal,SP – Exact – Summer Push,Summer Keywords,wireless headphones summer,EXACT,Paused,1.22,4280,84,1.96,100.80,1.20,8,672.00,15.00,6.67,9.52,12.40,4,14.80
+Seasonal,SP – Exact – Summer Push,Summer Keywords,headphones deal amazon,EXACT,Paused,1.20,3840,72,1.88,86.40,1.20,8,672.00,12.86,7.78,11.11,10.20,5,12.20
+Seasonal,SP – Exact – Summer Push,Summer Keywords,best headphones deal,EXACT,Paused,1.18,2840,58,2.04,68.40,1.18,6,504.00,13.57,7.37,10.34,8.60,6,10.20
+Seasonal,SP – Exact – Autumn Launch,Autumn Keywords,headphones autumn sale,EXACT,Enabled,1.22,5840,108,1.85,132.80,1.23,10,840.00,15.81,6.33,9.26,10.80,5,12.80
+Seasonal,SP – Exact – Autumn Launch,Autumn Keywords,noise cancelling headphones deal,EXACT,Enabled,1.20,4280,84,1.96,101.60,1.21,8,672.00,15.12,6.61,9.52,9.20,5,10.80
+Seasonal,SP – Exact – Black Friday,Black Friday KWs,headphones black friday,EXACT,Paused,1.52,38420,842,2.19,1284.20,1.53,98,9240.00,13.90,7.20,11.64,22.40,2,28.40
+Seasonal,SP – Exact – Black Friday,Black Friday KWs,black friday noise cancelling headphones,EXACT,Paused,1.48,28420,642,2.26,964.20,1.50,74,6972.00,13.83,7.23,11.53,18.60,3,23.40
+Seasonal,SP – Exact – Black Friday,Black Friday KWs,best headphone deals black friday,EXACT,Paused,1.44,22420,528,2.35,784.20,1.49,62,5848.00,13.41,7.46,11.74,16.40,3,20.80
+Seasonal,SP – Exact – Black Friday,Black Friday KWs,wireless headphones cyber monday,EXACT,Paused,1.46,18420,442,2.40,654.20,1.48,52,4904.00,13.34,7.50,11.76,14.80,4,18.60
+Seasonal,SP – Exact – Christmas,Christmas KWs,headphones christmas gift,EXACT,Paused,1.40,28420,584,2.05,812.20,1.39,68,6120.00,13.27,7.54,11.64,14.20,4,17.40
+Seasonal,SP – Exact – Christmas,Christmas KWs,christmas gift headphones,EXACT,Paused,1.38,22840,468,2.05,644.20,1.38,54,4860.00,13.26,7.54,11.54,12.40,5,15.20
+Seasonal,SP – Exact – Christmas,Christmas KWs,best headphones gift,EXACT,Paused,1.36,18420,384,2.08,524.20,1.37,44,3960.00,13.24,7.55,11.46,10.60,5,13.20
+Seasonal,SP – Exact – Valentine's,Valentine's KWs,valentines gift headphones,EXACT,Paused,1.26,8420,184,2.19,228.20,1.24,22,1980.00,11.52,8.68,11.96,16.40,3,20.20
+Seasonal,SP – Exact – Valentine's,Valentine's KWs,gift headphones for him,EXACT,Paused,1.24,6840,148,2.16,183.20,1.24,18,1620.00,11.31,8.84,12.16,14.20,4,17.80
+Seasonal,SP – Exact – Easter,Easter KWs,easter gift headphones,EXACT,Paused,1.22,4280,94,2.20,114.40,1.22,10,900.00,12.71,7.87,10.64,12.60,4,15.40

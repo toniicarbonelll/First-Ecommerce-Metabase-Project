@@ -1,0 +1,37 @@
+Campaign,Ad group,Keyword,Match type,Status,Max. CPC,Quality Score,Exp. CTR,Ad relevance,Landing page exp.,Impressions,Clicks,CTR,Avg. CPC,Cost,Conversions,Conv. rate,Cost / conv.,Conv. value,ROAS,First page CPC,Top of page CPC
+Velvet Matte Lipstick | Search,Lipstick - Exact,velvet matte lipstick,Exact,Eligible,$1.20,9,Above average,Above average,Average,18200,810,4.45%,$0.68,$550.80,34,4.20%,$16.20,$728.28,1.32,$0.89,$1.07
+Velvet Matte Lipstick | Search,Lipstick - Exact,matte lipstick,Exact,Eligible,$1.00,8,Average,Above average,Average,16400,720,4.39%,$0.71,$511.20,28,3.89%,$18.26,$599.76,1.17,$0.87,$1.10
+Velvet Matte Lipstick | Search,Lipstick - Phrase,best matte lipstick,Phrase,Eligible,$0.90,8,Above average,Average,Average,22100,840,3.80%,$0.62,$520.80,32,3.81%,$16.27,$675.68,1.30,$0.83,$1.16
+Velvet Matte Lipstick | Search,Lipstick - Phrase,velvet lipstick,Phrase,Eligible,$0.90,7,Average,Average,Average,14800,530,3.58%,$0.65,$344.50,19,3.58%,$18.13,$377.81,1.10,$0.89,$1.09
+Velvet Matte Lipstick | Search,Matte Lip - Broad,long lasting lipstick,Broad,Eligible,$0.70,7,Average,Average,Below average,14800,530,3.58%,$0.58,$307.40,19,3.58%,$16.18,$372.40,1.21,$0.73,$0.88
+Velvet Matte Lipstick | Search,Matte Lip - Broad,matte lip color,Broad,Eligible,$0.70,6,Below average,Average,Average,12400,420,3.39%,$0.54,$226.80,14,3.33%,$16.20,$271.60,1.20,$0.65,$0.88
+Glow Serum | Search,Serum - Exact,glow serum,Exact,Eligible,$1.80,9,Above average,Above average,Above average,19800,680,3.43%,$1.18,$802.40,38,5.59%,$21.12,"$1,658.70",2.07,$1.36,$1.71
+Glow Serum | Search,Serum - Exact,illuminating serum,Exact,Eligible,$1.80,9,Above average,Above average,Average,12100,490,4.05%,$1.24,$607.60,26,5.31%,$23.37,"$1,146.60",1.89,$1.63,$2.22
+Glow Serum | Search,Glow Skincare - Phrase,skin glow serum,Phrase,Eligible,$1.50,8,Above average,Average,Average,24300,810,3.33%,$1.02,$826.20,40,4.94%,$20.66,"$1,795.20",2.17,$1.23,$1.69
+Glow Serum | Search,Glow Skincare - Phrase,glow face serum,Phrase,Eligible,$1.50,7,Average,Average,Average,18400,620,3.37%,$0.98,$607.60,28,4.52%,$21.70,"$1,244.32",2.05,$1.33,$1.60
+Hydra-Plump Foundation | Search,Foundation - Exact,hydrating foundation,Exact,Eligible,$1.60,9,Above average,Above average,Above average,24800,940,3.79%,$0.96,$902.40,44,4.68%,$20.51,"$1,655.28",1.83,$1.30,$1.83
+Hydra-Plump Foundation | Search,Foundation - Exact,full coverage foundation,Exact,Eligible,$1.60,8,Above average,Above average,Average,18600,740,3.98%,$1.02,$754.80,34,4.59%,$22.20,"$1,292.00",1.71,$1.26,$1.57
+Hydra-Plump Foundation | Search,Foundation - Phrase,best foundation for dry skin,Phrase,Eligible,$1.20,7,Average,Average,Average,28100,810,2.88%,$0.84,$680.40,31,3.83%,$21.95,"$1,124.06",1.65,$1.17,$1.52
+Hydra-Plump Foundation | Search,Foundation - Broad,moisturising foundation makeup,Broad,Eligible,$0.90,6,Average,Below average,Average,21200,620,2.92%,$0.72,$446.40,21,3.39%,$21.26,$771.12,1.73,$0.84,$1.03
+Hydra-Plump Foundation | Search,Foundation - Broad,foundation for mature skin,Broad,Eligible,$0.90,7,Average,Average,Average,17800,560,3.15%,$0.76,$425.60,20,3.57%,$21.28,$720.00,1.69,$1.04,$1.44
+Skincare Bundle | Search,Skincare - Exact,luxury skincare set,Exact,Eligible,$1.80,9,Above average,Above average,Above average,21400,820,3.83%,$1.12,$918.40,48,5.85%,$19.13,"$2,592.00",2.82,$1.51,$2.14
+Skincare Bundle | Search,Beauty Bundle - Phrase,skincare gift set,Phrase,Eligible,$1.40,8,Above average,Average,Average,28400,920,3.24%,$0.94,$864.80,41,4.46%,$21.09,"$2,132.00",2.47,$1.21,$1.81
+Skincare Bundle | Search,Beauty Bundle - Phrase,premium skincare bundle,Phrase,Eligible,$1.40,8,Average,Above average,Average,21800,740,3.39%,$0.96,$710.40,34,4.59%,$20.89,"$1,714.96",2.41,$1.19,$1.63
+Skincare Bundle | Search,Luxury Skincare - Broad,luxury skincare brand,Broad,Eligible,$1.00,7,Average,Average,Average,24600,820,3.33%,$0.82,$672.40,36,4.39%,$18.68,"$1,746.00",2.60,$1.11,$1.54
+Skincare Bundle | Search,Luxury Skincare - Broad,anti ageing skincare,Broad,Eligible,$1.00,6,Below average,Average,Average,18200,560,3.08%,$0.84,$470.40,22,3.93%,$21.38,"$1,089.00",2.32,$1.15,$1.58
+Brand – Lumière & Co | Search,Brand Exact,lumière co,Exact,Eligible,$0.60,10,Above average,Above average,Above average,14200,1180,8.31%,$0.36,$424.80,68,5.76%,$6.25,"$2,381.36",5.61,$0.48,$0.58
+Brand – Lumière & Co | Search,Brand Exact,lumiere and co beauty,Exact,Eligible,$0.60,10,Above average,Above average,Above average,9800,820,8.37%,$0.40,$328.00,44,5.37%,$7.45,"$1,510.96",4.61,$0.48,$0.62
+Brand – Lumière & Co | Search,Brand + Product,lumière lipstick,Exact,Eligible,$0.60,10,Above average,Above average,Above average,8200,620,7.56%,$0.40,$248.00,36,5.81%,$6.89,$815.76,3.29,$0.47,$0.60
+Brand – Lumière & Co | Search,Brand + Product,lumiere makeup,Phrase,Eligible,$0.70,9,Above average,Above average,Average,7400,560,7.57%,$0.42,$235.20,28,5.00%,$8.40,$885.36,3.76,$0.49,$0.63
+Eye Products | Search,Mascara - Exact,volumising mascara,Exact,Eligible,$1.20,8,Above average,Average,Average,16800,580,3.45%,$0.66,$382.80,26,4.48%,$14.72,$583.44,1.52,$0.86,$1.13
+Eye Products | Search,Mascara - Exact,lengthening mascara,Exact,Eligible,$1.20,8,Average,Average,Average,13400,480,3.58%,$0.68,$326.40,20,4.17%,$16.32,$431.20,1.32,$0.84,$1.06
+Eye Products | Search,Eyeliner - Phrase,gel eyeliner pen,Phrase,Eligible,$1.00,8,Above average,Average,Average,18400,640,3.48%,$0.62,$396.80,28,4.38%,$14.17,$588.00,1.48,$0.75,$1.11
+Eye Products | Search,Eyeliner - Phrase,waterproof gel liner,Phrase,Eligible,$1.00,7,Average,Average,Average,14200,520,3.66%,$0.64,$332.80,22,4.23%,$15.13,$475.86,1.43,$0.84,$1.16
+Eye Products | Search,Eye Makeup - Broad,eye makeup set,Broad,Eligible,$0.80,6,Average,Below average,Average,14600,480,3.29%,$0.54,$259.20,16,3.33%,$16.20,$376.32,1.45,$0.64,$0.91
+Vitamin C Serum | Search,Vitamin C - Exact,vitamin c face serum,Exact,Eligible,$1.80,9,Above average,Above average,Above average,21300,820,3.85%,$1.16,$951.20,44,5.37%,$21.62,"$2,356.64",2.48,$1.38,$1.81
+Vitamin C Serum | Search,Vitamin C - Exact,best vitamin c serum,Exact,Eligible,$1.80,9,Above average,Above average,Average,16200,640,3.95%,$1.12,$716.80,32,5.00%,$22.40,"$1,680.64",2.34,$1.57,$2.19
+Vitamin C Serum | Search,Brightening Serum - Phrase,brightening serum,Phrase,Eligible,$1.40,8,Average,Above average,Average,19800,640,3.23%,$0.96,$614.40,30,4.69%,$20.48,"$1,484.70",2.42,$1.24,$1.74
+Vitamin C Serum | Search,Brightening Serum - Phrase,vitamin c brightening serum,Phrase,Eligible,$1.40,8,Above average,Average,Average,14800,540,3.65%,$0.98,$529.20,26,4.81%,$20.35,"$1,299.48",2.46,$1.33,$1.91
+Spring Sale | Search,Sale Exact,makeup sale,Exact,Paused,$1.20,7,Average,Average,Average,16200,480,2.96%,$0.82,$393.60,20,4.17%,$19.68,$505.00,1.28,$0.99,$1.20
+Spring Sale | Search,Sale Exact,beauty sale,Exact,Paused,$1.20,7,Average,Average,Below average,12400,360,2.90%,$0.78,$280.80,14,3.89%,$20.06,$346.50,1.23,$0.96,$1.23
+Spring Sale | Search,Promo - Broad,beauty products discount,Broad,Paused,$0.90,6,Below average,Average,Below average,17400,560,3.22%,$0.74,$414.40,23,4.11%,$18.02,$540.96,1.31,$0.89,$1.32

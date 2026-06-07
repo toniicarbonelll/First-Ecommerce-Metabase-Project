@@ -1,0 +1,44 @@
+Search term,Match type,Added / Excluded,Campaign,Ad group,Impressions,Clicks,CTR,Avg. CPC,Cost,Conversions,Conv. rate,Cost / conv.,Conv. value,ROAS
+velvet matte lipstick,Exact match,Added,Velvet Matte Lipstick | Search,Lipstick - Exact,4820,218,4.52%,$0.68,$148.24,9,4.13%,$16.47,$185.22,1.25
+matte lipstick,Exact match,Added,Velvet Matte Lipstick | Search,Lipstick - Exact,3640,162,4.45%,$0.71,$115.02,7,4.32%,$16.43,$142.59,1.24
+velvet matte lip color,Phrase match,Added,Velvet Matte Lipstick | Search,Lipstick - Phrase,2210,84,3.80%,$0.65,$54.60,3,3.57%,$18.20,$62.73,1.15
+best matte lipstick,Phrase match,Added,Velvet Matte Lipstick | Search,Lipstick - Phrase,3180,118,3.71%,$0.62,$73.16,5,4.24%,$14.63,$103.53,1.42
+long lasting matte lipstick,Broad match,None,Velvet Matte Lipstick | Search,Matte Lip - Broad,1840,53,2.88%,$0.58,$30.74,2,3.77%,$15.37,$38.80,1.26
+matte lip color,Broad match,None,Velvet Matte Lipstick | Search,Matte Lip - Broad,2610,72,2.76%,$0.54,$38.88,2,2.78%,$19.44,$38.80,1.00
+liquid matte lipstick,Broad match,None,Velvet Matte Lipstick | Search,Matte Lip - Broad,1920,48,2.50%,$0.54,$25.92,1,2.08%,$25.92,$19.40,0.75
+cheap matte lipstick,Broad match,Excluded,Velvet Matte Lipstick | Search,Matte Lip - Broad,640,18,2.81%,$0.42,$7.56,0,0.00%,--,$0.00,0.00
+glow serum,Exact match,Added,Glow Serum | Search,Serum - Exact,3210,148,4.61%,$1.18,$174.64,8,5.41%,$21.83,$349.20,2.00
+illuminating face serum,Exact match,Added,Glow Serum | Search,Serum - Exact,2480,112,4.52%,$1.24,$138.88,6,5.36%,$23.15,$261.90,1.89
+skin glow serum,Phrase match,Added,Glow Serum | Search,Glow Skincare - Phrase,2840,98,3.45%,$1.02,$99.96,5,5.10%,$19.99,$217.80,2.18
+glow serum for dry skin,Phrase match,Added,Glow Serum | Search,Glow Skincare - Phrase,1980,62,3.13%,$0.98,$60.76,3,4.84%,$20.25,$134.64,2.22
+best radiance serum,Phrase match,None,Glow Serum | Search,Glow Skincare - Phrase,2210,71,3.21%,$0.96,$68.16,3,4.23%,$22.72,$130.68,1.92
+hydrating foundation,Exact match,Added,Hydra-Plump Foundation | Search,Foundation - Exact,4840,182,3.76%,$0.96,$174.72,8,4.40%,$21.84,$300.96,1.72
+full coverage foundation,Exact match,Added,Hydra-Plump Foundation | Search,Foundation - Exact,3620,148,4.09%,$1.02,$150.96,7,4.73%,$21.57,$266.00,1.76
+best foundation for dry skin,Phrase match,Added,Hydra-Plump Foundation | Search,Foundation - Phrase,4280,136,3.18%,$0.84,$114.24,5,3.68%,$22.85,$183.15,1.60
+moisturising foundation makeup,Broad match,None,Hydra-Plump Foundation | Search,Foundation - Broad,2810,82,2.92%,$0.72,$59.04,3,3.66%,$19.68,$110.16,1.87
+foundation for mature skin,Broad match,Added,Hydra-Plump Foundation | Search,Foundation - Broad,2490,74,2.97%,$0.76,$56.24,3,4.05%,$18.75,$108.00,1.92
+luxury skincare set,Exact match,Added,Skincare Bundle | Search,Skincare - Exact,3840,148,3.85%,$1.12,$165.76,8,5.41%,$20.72,$436.32,2.63
+premium skincare bundle,Phrase match,Added,Skincare Bundle | Search,Beauty Bundle - Phrase,2980,94,3.15%,$0.96,$90.24,5,5.32%,$18.05,$254.80,2.82
+skincare gift set,Phrase match,Added,Skincare Bundle | Search,Beauty Bundle - Phrase,3640,118,3.24%,$0.92,$108.56,6,5.08%,$18.09,$318.24,2.93
+anti ageing skincare routine,Broad match,None,Skincare Bundle | Search,Luxury Skincare - Broad,2480,72,2.90%,$0.84,$60.48,3,4.17%,$20.16,$145.50,2.41
+luxury skincare brand,Broad match,None,Skincare Bundle | Search,Luxury Skincare - Broad,2980,86,2.89%,$0.82,$70.52,4,4.65%,$17.63,$198.00,2.81
+lumière co,Exact match,Added,Brand – Lumière & Co | Search,Brand Exact,2840,238,8.38%,$0.36,$85.68,14,5.88%,$6.12,$461.72,5.39
+lumiere and co,Exact match,Added,Brand – Lumière & Co | Search,Brand Exact,1980,162,8.18%,$0.38,$61.56,9,5.56%,$6.84,$296.82,4.82
+lumiere beauty,Phrase match,Added,Brand – Lumière & Co | Search,Brand + Product,1620,132,8.15%,$0.41,$54.12,7,5.30%,$7.73,$224.07,4.14
+lumière lipstick,Exact match,Added,Brand – Lumière & Co | Search,Brand + Product,1240,98,7.90%,$0.40,$39.20,5,5.10%,$7.84,$108.90,2.78
+lumiere makeup brand,Phrase match,None,Brand – Lumière & Co | Search,Brand + Product,980,82,8.37%,$0.42,$34.44,4,4.88%,$8.61,$124.00,3.60
+volumising mascara,Exact match,Added,Eye Products | Search,Mascara - Exact,2680,108,4.03%,$0.66,$71.28,5,4.63%,$14.26,$107.80,1.51
+gel eyeliner pen,Phrase match,Added,Eye Products | Search,Eyeliner - Phrase,2410,96,3.98%,$0.62,$59.52,4,4.17%,$14.88,$83.16,1.40
+waterproof gel eyeliner,Phrase match,Added,Eye Products | Search,Eyeliner - Phrase,2820,112,3.97%,$0.64,$71.68,5,4.46%,$14.34,$103.95,1.45
+eye makeup set,Broad match,None,Eye Products | Search,Eye Makeup - Broad,1980,64,3.23%,$0.54,$34.56,2,3.12%,$17.28,$48.48,1.40
+vitamin c face serum,Exact match,Added,Vitamin C Serum | Search,Vitamin C - Exact,3480,148,4.25%,$1.16,$171.68,8,5.41%,$21.46,$407.68,2.37
+best vitamin c serum,Phrase match,Added,Vitamin C Serum | Search,Vitamin C - Exact,2840,112,3.94%,$1.12,$125.44,6,5.36%,$20.91,$318.24,2.54
+brightening serum,Phrase match,Added,Vitamin C Serum | Search,Brightening Serum - Phrase,2980,102,3.42%,$0.96,$97.92,5,4.90%,$19.58,$245.00,2.50
+vitamin c brightening serum,Phrase match,Added,Vitamin C Serum | Search,Brightening Serum - Phrase,2210,84,3.80%,$0.98,$82.32,4,4.76%,$20.58,$199.92,2.43
+vitamin c skin serum,Broad match,None,Vitamin C Serum | Search,Brightening Serum - Phrase,1840,58,3.15%,$0.88,$51.04,2,3.45%,$25.52,$98.98,1.94
+makeup sale,Exact match,Added,Spring Sale | Search,Sale Exact,2180,82,3.76%,$0.82,$67.24,3,3.66%,$22.41,$74.25,1.10
+beauty sale uk,Phrase match,None,Spring Sale | Search,Sale Exact,1840,64,3.48%,$0.78,$49.92,2,3.12%,$24.96,$48.50,0.97
+beauty products discount,Broad match,None,Spring Sale | Search,Promo - Broad,2240,76,3.39%,$0.74,$56.24,3,3.95%,$18.75,$72.72,1.29
+cheap luxury makeup,Broad match,Excluded,Spring Sale | Search,Promo - Broad,540,14,2.59%,$0.48,$6.72,0,0.00%,--,$0.00,0.00
+contour palette,Broad match,None,Skincare Bundle | Search,Luxury Skincare - Broad,1640,54,3.29%,$0.76,$41.04,2,3.70%,$20.52,$52.38,1.28
+highlighter powder,Broad match,None,Skincare Bundle | Search,Luxury Skincare - Broad,1820,62,3.41%,$0.72,$44.64,2,3.23%,$22.32,$48.00,1.08

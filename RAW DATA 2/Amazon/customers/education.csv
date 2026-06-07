@@ -1,0 +1,31 @@
+snapshot_date,education_level,pct_of_buyers,pct_us_adults_ref,index
+2025-01-01,Less than High School,0.0108,0.12,0.09
+2025-01-01,High School / GED,0.096,0.271,0.35
+2025-01-01,Some College / Assoc.,0.1628,0.207,0.79
+2025-01-01,Bachelor's Degree,0.3738,0.226,1.65
+2025-01-01,Graduate / Prof. Degree,0.3504,0.143,2.45
+2025-02-01,Less than High School,0.0114,0.12,0.1
+2025-02-01,High School / GED,0.0972,0.271,0.36
+2025-02-01,Some College / Assoc.,0.1584,0.207,0.77
+2025-02-01,Bachelor's Degree,0.3962,0.226,1.75
+2025-02-01,Graduate / Prof. Degree,0.3483,0.143,2.44
+2025-03-01,Less than High School,0.0106,0.12,0.09
+2025-03-01,High School / GED,0.0944,0.271,0.35
+2025-03-01,Some College / Assoc.,0.1569,0.207,0.76
+2025-03-01,Bachelor's Degree,0.3849,0.226,1.7
+2025-03-01,Graduate / Prof. Degree,0.3561,0.143,2.49
+2025-04-01,Less than High School,0.0109,0.12,0.09
+2025-04-01,High School / GED,0.0946,0.271,0.35
+2025-04-01,Some College / Assoc.,0.1605,0.207,0.78
+2025-04-01,Bachelor's Degree,0.3961,0.226,1.75
+2025-04-01,Graduate / Prof. Degree,0.3488,0.143,2.44
+2025-05-01,Less than High School,0.0114,0.12,0.1
+2025-05-01,High School / GED,0.1008,0.271,0.37
+2025-05-01,Some College / Assoc.,0.1557,0.207,0.75
+2025-05-01,Bachelor's Degree,0.3877,0.226,1.72
+2025-05-01,Graduate / Prof. Degree,0.3531,0.143,2.47
+2025-06-01,Less than High School,0.011,0.12,0.09
+2025-06-01,High School / GED,0.0962,0.271,0.35
+2025-06-01,Some College / Assoc.,0.1638,0.207,0.79
+2025-06-01,Bachelor's Degree,0.3692,0.226,1.63
+2025-06-01,Graduate / Prof. Degree,0.3462,0.143,2.42

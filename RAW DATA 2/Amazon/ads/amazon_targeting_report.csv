@@ -1,0 +1,37 @@
+Campaign Name,Ad Group Name,Targeting,Match Type,Status,Bid,Impressions,Clicks,Click-Thru Rate (CTR),Cost Per Click (CPC),Spend,7 Day Total Sales,Total Advertising Cost of Sales (ACoS) ,Total Return on Advertising Spend (RoAS),7 Day Total Orders (#),7 Day Total Units (#),7 Day Conversion Rate,7 Day Advertised SKU Units (#),7 Day Advertised SKU Sales,7 Day Other SKU Units (#),7 Day Other SKU Sales
+LUM | SP | Velvet Matte Lipstick | Exact,Lipstick Exact,velvet matte lipstick,Exact,enabled,$0.80,18200,810,4.45%,$0.62,$502.20,$714.05,70.33%,1.42,34,39,4.20%,34,$604.05,5,$110.00
+LUM | SP | Velvet Matte Lipstick | Exact,Lipstick Exact,matte lipstick,Exact,enabled,$0.80,16400,720,4.39%,$0.66,$475.20,$648.06,73.33%,1.36,28,32,3.89%,28,$560.06,4,$88.00
+LUM | SP | Velvet Matte Lipstick | Exact,Lipstick Exact,velvet lip color,Exact,enabled,$0.75,12400,480,3.87%,$0.62,$297.60,$383.03,77.70%,1.29,18,19,3.75%,18,$361.03,1,$22.00
+LUM | SP | Velvet Matte Lipstick | Broad,Lipstick Broad,matte lipstick,Broad,enabled,$0.60,32100,1180,3.68%,$0.54,$637.20,$834.81,76.33%,1.31,42,44,3.56%,42,$790.81,2,$44.00
+LUM | SP | Velvet Matte Lipstick | Broad,Lipstick Broad,velvet lipstick,Broad,enabled,$0.60,18400,680,3.70%,$0.52,$353.60,$452.18,78.20%,1.28,22,23,3.24%,22,$430.18,1,$22.00
+LUM | SP | Velvet Matte Lipstick | Auto,Lipstick Auto,close-match,Auto,enabled,$0.55,42100,1280,3.04%,$0.48,$614.40,$885.14,69.41%,1.44,46,49,3.59%,46,$819.14,3,$66.00
+LUM | SP | Velvet Matte Lipstick | Auto,Lipstick Auto,substitutes,Auto,enabled,$0.55,28400,840,2.96%,$0.46,$386.40,$478.40,80.77%,1.24,24,26,2.86%,24,$434.40,2,$44.00
+LUM | SP | Velvet Matte Lipstick | Auto,Lipstick Auto,loose-match,Auto,enabled,$0.55,18200,540,2.97%,$0.44,$237.60,$284.19,83.61%,1.20,16,16,2.96%,16,$284.19,0,$0.00
+LUM | SP | Velvet Matte Lipstick | Auto,Lipstick Auto,complements,Auto,enabled,$0.55,7500,180,2.40%,$0.44,$79.20,$180.66,43.84%,2.28,10,10,5.56%,10,$180.66,0,$0.00
+LUM | SP | Glow Serum | Exact,Serum Exact,glow serum,Exact,enabled,$1.30,19800,680,3.43%,$1.04,$707.20,"$1,648.05",42.91%,2.33,38,40,5.59%,38,"$1,552.05",2,$96.00
+LUM | SP | Glow Serum | Exact,Serum Exact,illuminating serum,Exact,enabled,$1.30,12100,490,4.05%,$1.08,$529.20,"$1,295.16",40.86%,2.45,26,29,5.31%,26,"$1,151.16",3,$144.00
+LUM | SP | Glow Serum | Exact,Serum Exact,skin glow serum,Exact,enabled,$1.20,14300,520,3.64%,$1.02,$530.40,"$1,199.15",44.23%,2.26,28,30,5.38%,28,"$1,103.15",2,$96.00
+LUM | SP | Glow Serum | Auto,Serum Auto,close-match,Auto,enabled,$0.95,42100,1180,2.80%,$0.92,"$1,085.60","$2,439.66",44.50%,2.25,54,59,4.58%,54,"$2,199.66",5,$240.00
+LUM | SP | Glow Serum | Auto,Serum Auto,substitutes,Auto,enabled,$0.95,22400,560,2.50%,$0.90,$504.00,"$1,006.96",50.05%,2.00,22,25,3.93%,22,$862.96,3,$144.00
+LUM | SP | Hydra-Plump Foundation | Exact,Foundation Exact,hydrating foundation,Exact,enabled,$1.10,24800,940,3.79%,$0.86,$808.40,"$1,722.07",46.94%,2.13,44,48,4.68%,44,"$1,570.07",4,$152.00
+LUM | SP | Hydra-Plump Foundation | Exact,Foundation Exact,full coverage foundation,Exact,enabled,$1.10,18600,740,3.98%,$0.88,$651.20,"$1,197.12",54.40%,1.84,34,36,4.59%,34,"$1,121.12",2,$76.00
+LUM | SP | Hydra-Plump Foundation | Exact,Foundation Exact,plumping foundation,Exact,enabled,$1.00,14200,560,3.94%,$0.84,$470.40,$818.65,57.46%,1.74,24,26,4.29%,24,$742.65,2,$76.00
+LUM | SP | Hydra-Plump Foundation | Broad,Foundation Broad,hydrating foundation,Broad,enabled,$0.80,38200,1380,3.61%,$0.74,"$1,021.20","$1,792.81",56.96%,1.76,48,55,3.48%,48,"$1,526.81",7,$266.00
+LUM | SP | Hydra-Plump Foundation | Broad,Foundation Broad,full coverage foundation,Broad,enabled,$0.80,28400,980,3.45%,$0.72,$705.60,"$1,163.32",60.65%,1.65,36,37,3.67%,36,"$1,125.32",1,$38.00
+LUM | SP | Hydra-Plump Foundation | Auto,Foundation Auto,close-match,Auto,enabled,$0.70,54100,1820,3.36%,$0.68,"$1,237.60","$2,715.23",45.58%,2.19,68,76,3.74%,68,"$2,411.23",8,$304.00
+LUM | SP | Hydra-Plump Foundation | Auto,Foundation Auto,substitutes,Auto,enabled,$0.70,34200,1020,2.98%,$0.66,$673.20,"$1,274.48",52.82%,1.89,36,40,3.53%,36,"$1,122.48",4,$152.00
+LUM | SP | Vitamin C Serum | Exact,Vitamin C Exact,vitamin c face serum,Exact,enabled,$1.30,21300,820,3.85%,$1.08,$885.60,"$2,260.53",39.18%,2.55,44,49,5.37%,44,"$1,980.53",5,$280.00
+LUM | SP | Vitamin C Serum | Exact,Vitamin C Exact,best vitamin c serum,Exact,enabled,$1.30,16200,640,3.95%,$1.10,$704.00,"$1,959.09",35.94%,2.78,32,37,5.00%,32,"$1,679.09",5,$280.00
+LUM | SP | Vitamin C Serum | Exact,Vitamin C Exact,brightening vitamin c serum,Exact,enabled,$1.20,12800,480,3.75%,$1.06,$508.80,"$1,318.20",38.60%,2.59,24,26,5.00%,24,"$1,206.20",2,$112.00
+LUM | SP | Vitamin C Serum | Auto,Vitamin C Auto,close-match,Auto,enabled,$0.96,38200,1080,2.83%,$0.94,"$1,015.20","$2,456.40",41.33%,2.42,48,51,4.44%,48,"$2,288.40",3,$168.00
+LUM | SP | Eye Products | Exact,Eyeliner Exact,gel eyeliner pen,Exact,enabled,$0.85,18400,640,3.48%,$0.66,$422.40,$568.52,74.30%,1.35,28,31,4.38%,28,$508.52,3,$60.00
+LUM | SP | Eye Products | Exact,Mascara Exact,volumising mascara,Exact,enabled,$0.85,16800,580,3.45%,$0.64,$371.20,$512.72,72.40%,1.38,26,28,4.48%,26,$472.72,2,$40.00
+LUM | SP | Eye Products | Exact,Mascara Exact,lengthening mascara,Exact,enabled,$0.80,13400,480,3.58%,$0.62,$297.60,$392.49,75.82%,1.32,20,23,4.17%,20,$332.49,3,$60.00
+LUM | SP | Eye Products | Auto,Eye Auto,close-match,Auto,enabled,$0.60,44200,1420,3.21%,$0.58,$823.60,"$1,172.92",70.22%,1.42,54,62,3.80%,54,"$1,012.92",8,$160.00
+LUM | SP | Skincare Bundle | Exact,Skincare Bundle Exact,luxury skincare set,Exact,enabled,$1.20,21400,820,3.83%,$0.98,$803.60,"$2,642.48",30.41%,3.29,48,55,5.85%,48,"$2,278.48",7,$364.00
+LUM | SP | Skincare Bundle | Exact,Skincare Bundle Exact,skincare gift set,Exact,enabled,$1.20,18200,680,3.74%,$0.96,$652.80,"$1,941.48",33.62%,2.97,38,41,5.59%,38,"$1,785.48",3,$156.00
+LUM | SP | Skincare Bundle | Exact,Skincare Bundle Exact,premium skincare bundle,Exact,enabled,$1.10,14800,580,3.92%,$0.94,$545.20,"$1,465.05",37.21%,2.69,30,32,5.17%,30,"$1,361.05",2,$104.00
+LUM | SP | Brow Define Pencil | Exact,Brow Exact,brow pencil,Exact,enabled,$0.72,14200,520,3.66%,$0.58,$301.60,$336.41,89.65%,1.12,22,23,4.23%,22,$318.41,1,$18.00
+LUM | SP | Brow Define Pencil | Exact,Brow Exact,eyebrow pencil,Exact,enabled,$0.72,12800,460,3.59%,$0.56,$257.60,$289.87,88.87%,1.13,18,19,3.91%,18,$271.87,1,$18.00
+LUM | SP | Spring Sale | Exact,Sale Exact,makeup sale,Exact,paused,$0.90,16200,480,2.96%,$0.74,$355.20,$544.42,65.24%,1.53,20,23,4.17%,20,$466.42,3,$78.00
+LUM | SP | Spring Sale | Exact,Sale Exact,beauty sale,Exact,paused,$0.90,12400,360,2.90%,$0.72,$259.20,$365.99,70.82%,1.41,14,16,3.89%,14,$313.99,2,$52.00

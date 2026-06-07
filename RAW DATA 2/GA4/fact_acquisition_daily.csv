@@ -1,0 +1,373 @@
+date,source,medium,campaign,sessions,users,purchases,revenue
+2025-05-01,google,cpc,brand_search_es,336,263,13,1055.87
+2025-05-01,google,cpc,generic_search_es,227,200,5,333.32
+2025-05-01,google,cpc,retargeting_q2,136,106,6,546.7
+2025-05-01,google,organic,(not set),398,322,9,718.67
+2025-05-01,facebook,paid_social,prospecting_may,157,136,2,119.89
+2025-05-01,facebook,paid_social,retargeting_lookalike,144,127,5,376.1
+2025-05-01,instagram,paid_social,stories_promo,110,91,1,56.9
+2025-05-01,newsletter,email,weekly_digest,236,205,13,1289.38
+2025-05-01,newsletter,email,abandoned_cart,86,79,10,890.99
+2025-05-01,(direct),(none),(not set),290,253,11,929.95
+2025-05-01,bing,cpc,brand_search,59,46,2,144.32
+2025-05-01,affiliates,affiliate,partner_site_a,59,48,1,67.22
+2025-05-02,google,cpc,brand_search_es,335,279,13,1052.15
+2025-05-02,google,cpc,generic_search_es,192,176,4,303.75
+2025-05-02,google,cpc,retargeting_q2,123,109,5,441.84
+2025-05-02,google,organic,(not set),564,494,12,990.0
+2025-05-02,facebook,paid_social,prospecting_may,196,175,2,120.73
+2025-05-02,facebook,paid_social,retargeting_lookalike,121,99,4,362.87
+2025-05-02,instagram,paid_social,stories_promo,107,88,2,122.84
+2025-05-02,newsletter,email,weekly_digest,241,204,10,882.84
+2025-05-02,newsletter,email,abandoned_cart,86,70,11,1060.42
+2025-05-02,(direct),(none),(not set),250,203,10,831.9
+2025-05-02,bing,cpc,brand_search,46,36,1,78.32
+2025-05-02,affiliates,affiliate,partner_site_a,77,64,2,137.97
+2025-05-03,google,cpc,brand_search_es,445,382,23,2174.26
+2025-05-03,google,cpc,generic_search_es,204,181,4,298.63
+2025-05-03,google,cpc,retargeting_q2,151,132,6,537.45
+2025-05-03,google,organic,(not set),556,513,14,1043.19
+2025-05-03,facebook,paid_social,prospecting_may,206,166,3,222.14
+2025-05-03,facebook,paid_social,retargeting_lookalike,142,124,6,451.01
+2025-05-03,instagram,paid_social,stories_promo,122,105,2,126.92
+2025-05-03,newsletter,email,weekly_digest,203,168,8,829.44
+2025-05-03,newsletter,email,abandoned_cart,113,102,12,943.96
+2025-05-03,(direct),(none),(not set),348,320,9,744.49
+2025-05-03,bing,cpc,brand_search,54,48,2,138.44
+2025-05-03,affiliates,affiliate,partner_site_a,81,69,2,154.69
+2025-05-04,google,cpc,brand_search_es,367,297,16,1468.82
+2025-05-04,google,cpc,generic_search_es,221,182,5,383.31
+2025-05-04,google,cpc,retargeting_q2,161,138,7,594.91
+2025-05-04,google,organic,(not set),533,462,10,736.95
+2025-05-04,facebook,paid_social,prospecting_may,174,152,2,149.23
+2025-05-04,facebook,paid_social,retargeting_lookalike,173,136,6,511.95
+2025-05-04,instagram,paid_social,stories_promo,100,79,2,128.15
+2025-05-04,newsletter,email,weekly_digest,245,219,14,1218.22
+2025-05-04,newsletter,email,abandoned_cart,85,71,10,873.04
+2025-05-04,(direct),(none),(not set),332,292,14,1050.01
+2025-05-04,bing,cpc,brand_search,62,51,2,142.83
+2025-05-04,affiliates,affiliate,partner_site_a,73,61,2,134.45
+2025-05-05,google,cpc,brand_search_es,291,267,12,1134.54
+2025-05-05,google,cpc,generic_search_es,213,167,5,399.84
+2025-05-05,google,cpc,retargeting_q2,163,149,10,837.12
+2025-05-05,google,organic,(not set),477,387,10,706.32
+2025-05-05,facebook,paid_social,prospecting_may,167,154,2,145.27
+2025-05-05,facebook,paid_social,retargeting_lookalike,127,107,6,550.5
+2025-05-05,instagram,paid_social,stories_promo,96,85,1,59.93
+2025-05-05,newsletter,email,weekly_digest,245,212,12,1195.13
+2025-05-05,newsletter,email,abandoned_cart,71,61,9,859.04
+2025-05-05,(direct),(none),(not set),227,209,6,460.45
+2025-05-05,bing,cpc,brand_search,56,49,2,138.13
+2025-05-05,affiliates,affiliate,partner_site_a,79,64,2,146.07
+2025-05-06,google,cpc,brand_search_es,310,268,13,1249.0
+2025-05-06,google,cpc,generic_search_es,187,165,3,216.45
+2025-05-06,google,cpc,retargeting_q2,148,122,7,675.51
+2025-05-06,google,organic,(not set),406,344,11,972.47
+2025-05-06,facebook,paid_social,prospecting_may,148,120,1,75.07
+2025-05-06,facebook,paid_social,retargeting_lookalike,147,134,5,376.32
+2025-05-06,instagram,paid_social,stories_promo,106,93,2,140.73
+2025-05-06,newsletter,email,weekly_digest,221,172,13,1163.16
+2025-05-06,newsletter,email,abandoned_cart,89,81,9,718.9
+2025-05-06,(direct),(none),(not set),223,192,7,595.62
+2025-05-06,bing,cpc,brand_search,59,47,2,143.39
+2025-05-06,affiliates,affiliate,partner_site_a,69,63,2,128.11
+2025-05-07,google,cpc,brand_search_es,311,255,10,926.61
+2025-05-07,google,cpc,generic_search_es,220,180,4,299.67
+2025-05-07,google,cpc,retargeting_q2,136,106,5,496.84
+2025-05-07,google,organic,(not set),549,473,13,1047.34
+2025-05-07,facebook,paid_social,prospecting_may,152,121,2,149.02
+2025-05-07,facebook,paid_social,retargeting_lookalike,143,130,7,534.06
+2025-05-07,instagram,paid_social,stories_promo,86,68,1,68.81
+2025-05-07,newsletter,email,weekly_digest,202,176,8,829.58
+2025-05-07,newsletter,email,abandoned_cart,96,88,13,1248.72
+2025-05-07,(direct),(none),(not set),215,191,6,549.49
+2025-05-07,bing,cpc,brand_search,60,54,2,143.49
+2025-05-07,affiliates,affiliate,partner_site_a,77,61,2,154.22
+2025-05-08,google,cpc,brand_search_es,288,259,12,995.19
+2025-05-08,google,cpc,generic_search_es,232,188,3,205.65
+2025-05-08,google,cpc,retargeting_q2,131,119,8,689.41
+2025-05-08,google,organic,(not set),504,423,13,1035.93
+2025-05-08,facebook,paid_social,prospecting_may,202,161,3,188.26
+2025-05-08,facebook,paid_social,retargeting_lookalike,151,123,5,403.56
+2025-05-08,instagram,paid_social,stories_promo,102,84,2,126.35
+2025-05-08,newsletter,email,weekly_digest,201,174,9,888.39
+2025-05-08,newsletter,email,abandoned_cart,69,63,9,833.71
+2025-05-08,(direct),(none),(not set),282,248,9,669.9
+2025-05-08,bing,cpc,brand_search,58,48,2,164.7
+2025-05-08,affiliates,affiliate,partner_site_a,75,61,2,138.88
+2025-05-09,google,cpc,brand_search_es,308,253,11,938.73
+2025-05-09,google,cpc,generic_search_es,243,214,5,380.26
+2025-05-09,google,cpc,retargeting_q2,129,111,5,431.73
+2025-05-09,google,organic,(not set),467,404,11,861.7
+2025-05-09,facebook,paid_social,prospecting_may,171,138,2,149.09
+2025-05-09,facebook,paid_social,retargeting_lookalike,143,115,4,329.22
+2025-05-09,instagram,paid_social,stories_promo,99,82,2,133.59
+2025-05-09,newsletter,email,weekly_digest,223,181,9,749.44
+2025-05-09,newsletter,email,abandoned_cart,77,65,11,868.76
+2025-05-09,(direct),(none),(not set),251,219,7,608.38
+2025-05-09,bing,cpc,brand_search,54,44,2,133.96
+2025-05-09,affiliates,affiliate,partner_site_a,76,68,2,139.45
+2025-05-10,google,cpc,brand_search_es,333,307,14,1086.52
+2025-05-10,google,cpc,generic_search_es,225,204,4,317.41
+2025-05-10,google,cpc,retargeting_q2,175,162,9,907.46
+2025-05-10,google,organic,(not set),646,563,15,1186.36
+2025-05-10,facebook,paid_social,prospecting_may,231,199,3,215.93
+2025-05-10,facebook,paid_social,retargeting_lookalike,152,124,5,423.55
+2025-05-10,instagram,paid_social,stories_promo,122,104,2,119.18
+2025-05-10,newsletter,email,weekly_digest,210,172,9,809.39
+2025-05-10,newsletter,email,abandoned_cart,101,80,11,1013.06
+2025-05-10,(direct),(none),(not set),329,259,10,838.49
+2025-05-10,bing,cpc,brand_search,62,50,2,166.77
+2025-05-10,affiliates,affiliate,partner_site_a,85,75,3,226.58
+2025-05-11,google,cpc,brand_search_es,361,281,14,1292.1
+2025-05-11,google,cpc,generic_search_es,279,257,5,391.98
+2025-05-11,google,cpc,retargeting_q2,167,145,7,594.11
+2025-05-11,google,organic,(not set),553,433,11,906.36
+2025-05-11,facebook,paid_social,prospecting_may,199,160,2,123.85
+2025-05-11,facebook,paid_social,retargeting_lookalike,160,125,6,499.6
+2025-05-11,instagram,paid_social,stories_promo,93,81,1,62.42
+2025-05-11,newsletter,email,weekly_digest,207,173,9,810.84
+2025-05-11,newsletter,email,abandoned_cart,109,91,15,1425.15
+2025-05-11,(direct),(none),(not set),279,221,7,586.5
+2025-05-11,bing,cpc,brand_search,76,63,3,243.39
+2025-05-11,affiliates,affiliate,partner_site_a,87,77,3,197.63
+2025-05-12,google,cpc,brand_search_es,264,211,9,814.84
+2025-05-12,google,cpc,generic_search_es,214,173,4,314.96
+2025-05-12,google,cpc,retargeting_q2,123,107,7,578.07
+2025-05-12,google,organic,(not set),535,494,9,630.06
+2025-05-12,facebook,paid_social,prospecting_may,163,143,2,132.63
+2025-05-12,facebook,paid_social,retargeting_lookalike,140,110,6,507.02
+2025-05-12,instagram,paid_social,stories_promo,81,72,1,64.52
+2025-05-12,newsletter,email,weekly_digest,181,167,10,905.53
+2025-05-12,newsletter,email,abandoned_cart,82,68,10,846.47
+2025-05-12,(direct),(none),(not set),292,263,8,737.43
+2025-05-12,bing,cpc,brand_search,57,51,2,149.65
+2025-05-12,affiliates,affiliate,partner_site_a,75,69,2,152.5
+2025-05-13,google,cpc,brand_search_es,324,276,13,1193.71
+2025-05-13,google,cpc,generic_search_es,192,174,4,266.64
+2025-05-13,google,cpc,retargeting_q2,159,129,8,747.28
+2025-05-13,google,organic,(not set),459,359,11,802.64
+2025-05-13,facebook,paid_social,prospecting_may,156,140,2,148.41
+2025-05-13,facebook,paid_social,retargeting_lookalike,139,114,4,363.27
+2025-05-13,instagram,paid_social,stories_promo,80,71,1,66.9
+2025-05-13,newsletter,email,weekly_digest,224,196,11,1106.69
+2025-05-13,newsletter,email,abandoned_cart,72,58,10,839.07
+2025-05-13,(direct),(none),(not set),267,227,9,733.64
+2025-05-13,bing,cpc,brand_search,59,48,2,143.64
+2025-05-13,affiliates,affiliate,partner_site_a,63,50,1,64.52
+2025-05-14,google,cpc,brand_search_es,324,289,11,891.86
+2025-05-14,google,cpc,generic_search_es,208,184,5,372.19
+2025-05-14,google,cpc,retargeting_q2,129,102,6,510.29
+2025-05-14,google,organic,(not set),424,331,9,672.49
+2025-05-14,facebook,paid_social,prospecting_may,204,176,2,123.8
+2025-05-14,facebook,paid_social,retargeting_lookalike,147,125,7,584.2
+2025-05-14,instagram,paid_social,stories_promo,93,78,1,56.22
+2025-05-14,newsletter,email,weekly_digest,243,206,14,1284.64
+2025-05-14,newsletter,email,abandoned_cart,71,62,7,564.14
+2025-05-14,(direct),(none),(not set),265,218,11,829.4
+2025-05-14,bing,cpc,brand_search,60,52,2,141.99
+2025-05-14,affiliates,affiliate,partner_site_a,70,59,2,154.27
+2025-05-15,google,cpc,brand_search_es,376,310,17,1517.91
+2025-05-15,google,cpc,generic_search_es,228,210,4,275.47
+2025-05-15,google,cpc,retargeting_q2,148,118,6,490.32
+2025-05-15,google,organic,(not set),394,333,9,675.38
+2025-05-15,facebook,paid_social,prospecting_may,158,139,2,134.5
+2025-05-15,facebook,paid_social,retargeting_lookalike,138,126,6,506.77
+2025-05-15,instagram,paid_social,stories_promo,100,92,1,63.67
+2025-05-15,newsletter,email,weekly_digest,221,202,13,1096.3
+2025-05-15,newsletter,email,abandoned_cart,74,61,10,894.62
+2025-05-15,(direct),(none),(not set),240,191,9,782.81
+2025-05-15,bing,cpc,brand_search,63,53,2,136.69
+2025-05-15,affiliates,affiliate,partner_site_a,58,48,1,66.75
+2025-05-16,google,cpc,brand_search_es,272,251,13,1151.41
+2025-05-16,google,cpc,generic_search_es,244,226,5,349.53
+2025-05-16,google,cpc,retargeting_q2,116,103,6,565.85
+2025-05-16,google,organic,(not set),551,444,12,978.67
+2025-05-16,facebook,paid_social,prospecting_may,174,138,2,130.56
+2025-05-16,facebook,paid_social,retargeting_lookalike,137,124,5,429.06
+2025-05-16,instagram,paid_social,stories_promo,87,80,1,63.76
+2025-05-16,newsletter,email,weekly_digest,206,170,9,941.47
+2025-05-16,newsletter,email,abandoned_cart,82,70,12,1095.96
+2025-05-16,(direct),(none),(not set),263,221,7,561.73
+2025-05-16,bing,cpc,brand_search,60,52,2,141.19
+2025-05-16,affiliates,affiliate,partner_site_a,71,65,2,148.76
+2025-05-17,google,cpc,brand_search_es,326,301,14,1141.79
+2025-05-17,google,cpc,generic_search_es,217,187,4,267.1
+2025-05-17,google,cpc,retargeting_q2,194,177,10,826.45
+2025-05-17,google,organic,(not set),634,541,15,1187.52
+2025-05-17,facebook,paid_social,prospecting_may,189,171,3,191.45
+2025-05-17,facebook,paid_social,retargeting_lookalike,156,130,7,575.14
+2025-05-17,instagram,paid_social,stories_promo,127,115,2,134.77
+2025-05-17,newsletter,email,weekly_digest,240,220,12,1214.78
+2025-05-17,newsletter,email,abandoned_cart,92,75,12,1182.44
+2025-05-17,(direct),(none),(not set),305,244,10,799.15
+2025-05-17,bing,cpc,brand_search,66,56,2,145.5
+2025-05-17,affiliates,affiliate,partner_site_a,73,64,2,132.92
+2025-05-18,google,cpc,brand_search_es,415,326,20,1825.7
+2025-05-18,google,cpc,generic_search_es,275,230,5,398.48
+2025-05-18,google,cpc,retargeting_q2,193,164,8,728.4
+2025-05-18,google,organic,(not set),584,531,15,1168.02
+2025-05-18,facebook,paid_social,prospecting_may,208,176,3,199.59
+2025-05-18,facebook,paid_social,retargeting_lookalike,161,129,6,547.4
+2025-05-18,instagram,paid_social,stories_promo,105,92,2,136.64
+2025-05-18,newsletter,email,weekly_digest,279,253,13,1168.23
+2025-05-18,newsletter,email,abandoned_cart,108,96,16,1251.17
+2025-05-18,(direct),(none),(not set),259,226,10,929.09
+2025-05-18,bing,cpc,brand_search,70,59,2,156.88
+2025-05-18,affiliates,affiliate,partner_site_a,93,78,3,233.62
+2025-05-19,google,cpc,brand_search_es,267,240,10,843.87
+2025-05-19,google,cpc,generic_search_es,183,157,3,237.59
+2025-05-19,google,cpc,retargeting_q2,123,97,7,655.3
+2025-05-19,google,organic,(not set),435,398,8,626.11
+2025-05-19,facebook,paid_social,prospecting_may,159,130,1,72.97
+2025-05-19,facebook,paid_social,retargeting_lookalike,148,130,5,404.27
+2025-05-19,instagram,paid_social,stories_promo,89,77,1,61.86
+2025-05-19,newsletter,email,weekly_digest,191,173,8,731.19
+2025-05-19,newsletter,email,abandoned_cart,84,68,11,985.38
+2025-05-19,(direct),(none),(not set),306,252,13,1119.98
+2025-05-19,bing,cpc,brand_search,50,43,2,160.93
+2025-05-19,affiliates,affiliate,partner_site_a,58,50,2,155.77
+2025-05-20,google,cpc,brand_search_es,295,265,13,1090.91
+2025-05-20,google,cpc,generic_search_es,220,192,4,311.69
+2025-05-20,google,cpc,retargeting_q2,148,134,8,798.48
+2025-05-20,google,organic,(not set),505,417,10,805.09
+2025-05-20,facebook,paid_social,prospecting_may,189,149,2,144.08
+2025-05-20,facebook,paid_social,retargeting_lookalike,114,91,4,365.12
+2025-05-20,instagram,paid_social,stories_promo,96,88,2,118.65
+2025-05-20,newsletter,email,weekly_digest,234,199,13,1294.31
+2025-05-20,newsletter,email,abandoned_cart,80,63,12,964.95
+2025-05-20,(direct),(none),(not set),303,275,11,1018.16
+2025-05-20,bing,cpc,brand_search,64,57,2,162.6
+2025-05-20,affiliates,affiliate,partner_site_a,57,49,2,147.89
+2025-05-21,google,cpc,brand_search_es,339,294,17,1635.29
+2025-05-21,google,cpc,generic_search_es,180,146,2,161.65
+2025-05-21,google,cpc,retargeting_q2,143,131,6,488.76
+2025-05-21,google,organic,(not set),535,490,10,772.61
+2025-05-21,facebook,paid_social,prospecting_may,152,140,2,135.76
+2025-05-21,facebook,paid_social,retargeting_lookalike,111,101,3,243.26
+2025-05-21,instagram,paid_social,stories_promo,100,89,2,123.55
+2025-05-21,newsletter,email,weekly_digest,228,183,11,934.49
+2025-05-21,newsletter,email,abandoned_cart,84,70,12,937.57
+2025-05-21,(direct),(none),(not set),247,209,10,900.81
+2025-05-21,bing,cpc,brand_search,47,41,1,84.72
+2025-05-21,affiliates,affiliate,partner_site_a,66,55,2,129.12
+2025-05-22,google,cpc,brand_search_es,360,305,16,1439.34
+2025-05-22,google,cpc,generic_search_es,217,169,4,277.78
+2025-05-22,google,cpc,retargeting_q2,121,104,5,483.96
+2025-05-22,google,organic,(not set),429,348,11,833.24
+2025-05-22,facebook,paid_social,prospecting_may,152,139,1,73.85
+2025-05-22,facebook,paid_social,retargeting_lookalike,113,90,4,302.38
+2025-05-22,instagram,paid_social,stories_promo,100,78,1,67.38
+2025-05-22,newsletter,email,weekly_digest,190,157,8,671.22
+2025-05-22,newsletter,email,abandoned_cart,92,79,12,1049.98
+2025-05-22,(direct),(none),(not set),286,245,8,664.61
+2025-05-22,bing,cpc,brand_search,63,49,2,165.39
+2025-05-22,affiliates,affiliate,partner_site_a,70,59,2,127.03
+2025-05-23,google,cpc,brand_search_es,317,266,15,1301.95
+2025-05-23,google,cpc,generic_search_es,240,189,3,227.77
+2025-05-23,google,cpc,retargeting_q2,118,96,6,552.34
+2025-05-23,google,organic,(not set),449,417,10,781.22
+2025-05-23,facebook,paid_social,prospecting_may,181,143,2,147.52
+2025-05-23,facebook,paid_social,retargeting_lookalike,137,122,6,458.35
+2025-05-23,instagram,paid_social,stories_promo,93,75,1,62.3
+2025-05-23,newsletter,email,weekly_digest,203,161,10,977.25
+2025-05-23,newsletter,email,abandoned_cart,81,65,12,946.29
+2025-05-23,(direct),(none),(not set),291,231,8,702.05
+2025-05-23,bing,cpc,brand_search,61,52,2,154.25
+2025-05-23,affiliates,affiliate,partner_site_a,65,51,2,147.63
+2025-05-24,google,cpc,brand_search_es,411,374,19,1838.82
+2025-05-24,google,cpc,generic_search_es,256,213,5,344.49
+2025-05-24,google,cpc,retargeting_q2,174,141,7,689.8
+2025-05-24,google,organic,(not set),539,482,12,1017.9
+2025-05-24,facebook,paid_social,prospecting_may,232,214,3,209.56
+2025-05-24,facebook,paid_social,retargeting_lookalike,161,126,7,619.39
+2025-05-24,instagram,paid_social,stories_promo,102,82,2,120.22
+2025-05-24,newsletter,email,weekly_digest,233,181,14,1336.95
+2025-05-24,newsletter,email,abandoned_cart,96,76,12,937.05
+2025-05-24,(direct),(none),(not set),333,270,11,878.14
+2025-05-24,bing,cpc,brand_search,61,54,2,154.47
+2025-05-24,affiliates,affiliate,partner_site_a,70,55,2,146.02
+2025-05-25,google,cpc,brand_search_es,401,329,18,1560.61
+2025-05-25,google,cpc,generic_search_es,242,198,5,335.71
+2025-05-25,google,cpc,retargeting_q2,161,132,9,816.37
+2025-05-25,google,organic,(not set),600,472,12,970.6
+2025-05-25,facebook,paid_social,prospecting_may,169,139,2,124.16
+2025-05-25,facebook,paid_social,retargeting_lookalike,139,115,4,347.44
+2025-05-25,instagram,paid_social,stories_promo,99,82,2,126.01
+2025-05-25,newsletter,email,weekly_digest,277,249,11,1123.78
+2025-05-25,newsletter,email,abandoned_cart,83,64,12,1147.77
+2025-05-25,(direct),(none),(not set),315,272,11,894.97
+2025-05-25,bing,cpc,brand_search,55,43,2,162.99
+2025-05-25,affiliates,affiliate,partner_site_a,86,77,3,191.95
+2025-05-26,google,cpc,brand_search_es,359,293,16,1400.01
+2025-05-26,google,cpc,generic_search_es,202,166,3,213.11
+2025-05-26,google,cpc,retargeting_q2,123,105,5,456.09
+2025-05-26,google,organic,(not set),550,457,13,1105.61
+2025-05-26,facebook,paid_social,prospecting_may,194,158,2,126.12
+2025-05-26,facebook,paid_social,retargeting_lookalike,134,119,5,378.23
+2025-05-26,instagram,paid_social,stories_promo,104,88,2,133.86
+2025-05-26,newsletter,email,weekly_digest,206,189,10,970.52
+2025-05-26,newsletter,email,abandoned_cart,88,80,11,886.91
+2025-05-26,(direct),(none),(not set),219,185,7,549.58
+2025-05-26,bing,cpc,brand_search,46,39,1,75.12
+2025-05-26,affiliates,affiliate,partner_site_a,58,52,1,77.21
+2025-05-27,google,cpc,brand_search_es,360,314,15,1293.32
+2025-05-27,google,cpc,generic_search_es,214,192,5,365.54
+2025-05-27,google,cpc,retargeting_q2,155,136,7,633.27
+2025-05-27,google,organic,(not set),419,330,7,605.97
+2025-05-27,facebook,paid_social,prospecting_may,165,146,2,125.31
+2025-05-27,facebook,paid_social,retargeting_lookalike,118,99,4,329.79
+2025-05-27,instagram,paid_social,stories_promo,83,69,1,61.62
+2025-05-27,newsletter,email,weekly_digest,197,171,11,1070.56
+2025-05-27,newsletter,email,abandoned_cart,71,56,9,750.97
+2025-05-27,(direct),(none),(not set),280,245,11,994.79
+2025-05-27,bing,cpc,brand_search,51,44,1,73.26
+2025-05-27,affiliates,affiliate,partner_site_a,81,71,2,145.24
+2025-05-28,google,cpc,brand_search_es,370,305,15,1396.35
+2025-05-28,google,cpc,generic_search_es,233,205,5,391.2
+2025-05-28,google,cpc,retargeting_q2,149,127,8,714.62
+2025-05-28,google,organic,(not set),456,380,8,588.65
+2025-05-28,facebook,paid_social,prospecting_may,203,173,2,124.17
+2025-05-28,facebook,paid_social,retargeting_lookalike,110,99,3,261.99
+2025-05-28,instagram,paid_social,stories_promo,106,96,1,60.53
+2025-05-28,newsletter,email,weekly_digest,230,183,11,950.18
+2025-05-28,newsletter,email,abandoned_cart,95,85,13,1052.17
+2025-05-28,(direct),(none),(not set),254,213,9,699.94
+2025-05-28,bing,cpc,brand_search,53,43,2,150.14
+2025-05-28,affiliates,affiliate,partner_site_a,70,57,2,140.94
+2025-05-29,google,cpc,brand_search_es,358,298,18,1748.07
+2025-05-29,google,cpc,generic_search_es,207,170,4,297.95
+2025-05-29,google,cpc,retargeting_q2,163,147,10,831.03
+2025-05-29,google,organic,(not set),436,382,11,880.38
+2025-05-29,facebook,paid_social,prospecting_may,149,135,2,128.98
+2025-05-29,facebook,paid_social,retargeting_lookalike,142,116,6,450.36
+2025-05-29,instagram,paid_social,stories_promo,92,84,1,62.26
+2025-05-29,newsletter,email,weekly_digest,198,155,8,752.36
+2025-05-29,newsletter,email,abandoned_cart,76,70,9,702.32
+2025-05-29,(direct),(none),(not set),300,271,11,976.85
+2025-05-29,bing,cpc,brand_search,47,38,2,159.15
+2025-05-29,affiliates,affiliate,partner_site_a,60,53,2,125.14
+2025-05-30,google,cpc,brand_search_es,271,221,13,1144.25
+2025-05-30,google,cpc,generic_search_es,227,195,3,210.71
+2025-05-30,google,cpc,retargeting_q2,129,101,6,584.51
+2025-05-30,google,organic,(not set),472,376,12,970.01
+2025-05-30,facebook,paid_social,prospecting_may,144,123,1,62.18
+2025-05-30,facebook,paid_social,retargeting_lookalike,126,109,4,321.43
+2025-05-30,instagram,paid_social,stories_promo,100,79,2,112.93
+2025-05-30,newsletter,email,weekly_digest,211,180,13,1237.88
+2025-05-30,newsletter,email,abandoned_cart,81,68,10,981.6
+2025-05-30,(direct),(none),(not set),236,184,9,719.18
+2025-05-30,bing,cpc,brand_search,59,51,2,160.58
+2025-05-30,affiliates,affiliate,partner_site_a,65,51,2,152.68
+2025-05-31,google,cpc,brand_search_es,333,298,14,1275.12
+2025-05-31,google,cpc,generic_search_es,259,233,4,315.62
+2025-05-31,google,cpc,retargeting_q2,162,133,6,506.62
+2025-05-31,google,organic,(not set),472,434,10,882.74
+2025-05-31,facebook,paid_social,prospecting_may,209,170,3,188.88
+2025-05-31,facebook,paid_social,retargeting_lookalike,145,130,7,550.85
+2025-05-31,instagram,paid_social,stories_promo,96,80,2,133.36
+2025-05-31,newsletter,email,weekly_digest,283,237,17,1596.54
+2025-05-31,newsletter,email,abandoned_cart,100,91,12,1132.32
+2025-05-31,(direct),(none),(not set),331,262,11,983.63
+2025-05-31,bing,cpc,brand_search,65,53,2,157.87
+2025-05-31,affiliates,affiliate,partner_site_a,76,66,2,148.47

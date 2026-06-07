@@ -1,0 +1,52 @@
+version: "3.9"
+
+services:
+  postgres:
+    build:
+      context: ./db
+    container_name: postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: acarbone
+      POSTGRES_PASSWORD: mb090995!
+      POSTGRES_DB: ecommerce_db
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U acarbone -d ecommerce_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  metabase:
+    build:
+      context: ./app
+    container_name: metabase
+    restart: unless-stopped
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+    ports:
+      - "3000:3000"
+
+    environment:
+      MB_DB_TYPE: postgres
+      MB_DB_DBNAME: ecommerce_db
+      MB_DB_PORT: 5432
+      MB_DB_USER: acarbone
+      MB_DB_PASS: mb090995!
+      MB_DB_HOST: postgres
+      
+    extra_hosts:
+    - "host.docker.internal:host-gateway"
+
+volumes:
+  postgres_data:

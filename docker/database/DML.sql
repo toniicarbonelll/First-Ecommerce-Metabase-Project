@@ -1,0 +1,1 @@
+-- INSERT INTO public.transactions (ticker,"name",purchase_direction,purchase_type,traded,filed,days_to_file,quiver_upload_date,quiver_upload_time,traded_close,filed_close,quiver_open,quiver_close,traded_to_quiver) VALUES

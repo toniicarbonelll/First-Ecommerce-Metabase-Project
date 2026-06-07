@@ -1,0 +1,321 @@
+First Name,Last Name,Email,Email Marketing Consent,SMS Marketing Consent,Phone,Phone Marketing Consent,Country Code,Country,Province,Province Code,City,Zip,Address1,Address2,Company,Note,Tags,Tax Exempt,Total Spent,Total Orders,Currency,Customer ID,Metafield: customer.skin_type [single_line_text_field],Metafield: customer.birthday [date]
+Lily,Johansson,lily.johansson72@gmail.com,yes,no,,,SE,Sweden,,,Stockholm,29536,38 Via Roma,Apt 9,,,wholesale,no,363.72,6,SEK,6000000000,combination,1995-01-12
+Elena,Davis,elena.davis86@gmail.com,no,yes,,,BE,Belgium,,,Brussels,63264,42 Rua Augusta,,,,vip,no,633.52,12,EUR,6000000001,dry,1980-07-26
+Nora,Taylor,nora.taylor21@protonmail.com,yes,no,,,NL,Netherlands,,,Amsterdam,71694,59 Passeig de Gràcia,Floor 4,,,loyal-customer,no,160.13,8,EUR,6000000002,combination,
+Marie,Taylor,marie.taylor45@protonmail.com,no,no,,,AT,Austria,,,Vienna,80282,46 High Street,,,,,no,228.62,1,EUR,6000000003,sensitive,
+Jennifer,Johansson,jennifer.johansson78@icloud.com,yes,yes,,,BE,Belgium,,,Brussels,34914,134 Rua Augusta,Apt 35,,,newsletter,no,180.48,12,EUR,6000000004,normal,
+Ashley,Müller,ashley.müller85@gmail.com,no,no,+34 651 512 813,,ES,Spain,Andalusia,AN,Seville,63528,171 Via Roma,Apt 44,,,vip,no,206.26,3,EUR,6000000005,normal,1970-05-10
+Elena,Johansson,elena.johansson75@icloud.com,yes,no,+34 637 623 584,,ES,Spain,Basque Country,BA,Bilbao,98555,22 Rue de Rivoli,,,,vip,no,520.05,12,EUR,6000000006,dry,1977-04-05
+Emma,Dubois,emma.dubois32@yahoo.com,yes,yes,+34 683 299 835,,ES,Spain,Basque Country,BA,Bilbao,92544,38 Hauptstraße,,,,newsletter,no,458.70,8,EUR,6000000007,normal,
+Lena,Larsson,lena.larsson7@icloud.com,yes,no,+34 695 643 672,,ES,Spain,Andalusia,AN,Málaga,70901,130 Via Roma,,,,wholesale,no,395.13,8,EUR,6000000008,,1984-05-25
+Nora,Taylor,nora.taylor99@icloud.com,no,no,+34 619 830 392,,ES,Spain,Valencian Community,VA,Valencia,67654,21 Passeig de Gràcia,Floor 4,,,loyal-customer,no,167.73,6,EUR,6000000009,,
+Elena,Robert,elena.robert54@yahoo.com,no,yes,+34 636 952 530,,ES,Spain,Andalusia,AN,Málaga,18161,196 High Street,,,,,no,265.37,10,EUR,6000000010,combination,
+Olivia,Andersson,olivia.andersson69@protonmail.com,yes,no,+34 672 129 498,,ES,Spain,Valencian Community,VA,Valencia,67125,43 Rua Augusta,,,,newsletter,no,231.76,11,EUR,6000000011,normal,1991-01-03
+Grace,González,grace.gonzález60@hotmail.com,yes,no,+34 668 434 445,,ES,Spain,Basque Country,BA,Bilbao,37742,65 Rua Augusta,,,,loyal-customer,no,499.57,7,EUR,6000000012,,2000-06-08
+Marie,Dubois,marie.dubois97@gmail.com,yes,no,,,IT,Italy,,,Rome,91439,30 High Street,Apt 14,,,newsletter,no,116.00,3,EUR,6000000013,combination,
+Tanja,López,tanja.lópez21@outlook.com,no,yes,+34 683 793 484,,ES,Spain,Catalonia,CA,Barcelona,50888,152 Hauptstraße,,,,vip,no,269.89,12,EUR,6000000014,,1997-11-20
+Camille,Dubois,camille.dubois45@icloud.com,no,no,+34 692 449 112,,ES,Spain,Basque Country,BA,Bilbao,76317,93 Hauptstraße,Floor 3,,,,no,555.23,8,EUR,6000000015,dry,2000-11-09
+Monika,Petersen,monika.petersen60@yahoo.com,yes,no,,,NL,Netherlands,,,Amsterdam,21359,146 High Street,Apt 43,,,vip,no,195.72,8,EUR,6000000016,oily,
+Jennifer,Williams,jennifer.williams63@hotmail.com,yes,yes,+34 699 382 669,,ES,Spain,Andalusia,AN,Seville,88139,185 Via Roma,Floor 4,,,,no,26.40,4,EUR,6000000017,,1984-01-03
+Rosa,Miller,rosa.miller52@protonmail.com,yes,no,+34 670 666 643,,ES,Spain,Region of Murcia,RE,Murcia,58368,91 Hauptstraße,Apt 30,,,wholesale,no,236.57,12,EUR,6000000018,combination,
+Giulia,Müller,giulia.müller16@protonmail.com,yes,no,+34 645 841 703,,ES,Spain,Valencian Community,VA,Valencia,73464,26 Rua Augusta,,,,wholesale,no,635.26,9,EUR,6000000019,combination,
+Sophie,González,sophie.gonzález36@gmail.com,no,no,+34 691 989 870,,ES,Spain,Andalusia,AN,Seville,26551,121 Via Roma,,,,wholesale,no,329.25,1,EUR,6000000020,oily,
+Fatima,López,fatima.lópez9@yahoo.com,yes,yes,+34 616 255 252,,ES,Spain,Aragon,AR,Zaragoza,99974,31 High Street,,,,,no,531.02,5,EUR,6000000021,sensitive,
+Lily,Ferrari,lily.ferrari76@yahoo.com,no,yes,+34 622 881 312,,ES,Spain,Aragon,AR,Zaragoza,89905,41 Passeig de Gràcia,,,,,no,414.07,5,EUR,6000000022,oily,
+Tanja,Petersen,tanja.petersen38@gmail.com,yes,no,+34 619 803 339,,ES,Spain,Region of Murcia,RE,Murcia,69510,51 Via Roma,,,,wholesale,no,602.06,11,EUR,6000000023,combination,1972-01-06
+Clara,Rossi,clara.rossi57@gmail.com,no,yes,+34 644 612 652,,ES,Spain,Andalusia,AN,Seville,62757,111 Hauptstraße,,,,wholesale,no,331.09,2,EUR,6000000024,oily,
+Nina,Bernard,nina.bernard98@protonmail.com,no,no,+34 670 631 767,,ES,Spain,Catalonia,CA,Barcelona,32962,112 Hauptstraße,Floor 2,,,vip,no,298.60,5,EUR,6000000025,combination,
+Jennifer,Martinez,jennifer.martinez21@outlook.com,no,no,+34 661 933 878,,ES,Spain,Andalusia,AN,Málaga,96846,65 Rue de Rivoli,,,,,no,366.56,8,EUR,6000000026,,1984-07-02
+Giulia,Weber,giulia.weber80@yahoo.com,yes,yes,+34 626 394 548,,ES,Spain,Valencian Community,VA,Valencia,81987,162 High Street,Apt 16,,,,no,574.93,8,EUR,6000000027,sensitive,
+Mia,Garcia,mia.garcia29@gmail.com,yes,no,+34 673 833 398,,ES,Spain,Region of Murcia,RE,Murcia,30181,121 Passeig de Gràcia,Floor 3,,,newsletter,no,340.59,5,EUR,6000000028,dry,1986-12-05
+Marie,Taylor,marie.taylor99@yahoo.com,no,no,+34 646 843 405,,ES,Spain,Valencian Community,VA,Valencia,10336,39 Via Roma,Apt 35,,,,no,547.61,10,EUR,6000000029,combination,1987-07-15
+Jennifer,Brown,jennifer.brown90@hotmail.com,yes,no,,,NL,Netherlands,,,Amsterdam,63841,98 Via Roma,Floor 3,,,newsletter,no,47.50,12,EUR,6000000030,oily,
+Vera,Schmidt,vera.schmidt13@yahoo.com,no,yes,,,PT,Portugal,,,Lisbon,12011,20 Via Roma,Floor 6,,,,no,475.14,7,EUR,6000000031,,
+Ashley,Becker,ashley.becker41@protonmail.com,no,yes,+34 640 746 800,,ES,Spain,Catalonia,CA,Barcelona,18968,112 Calle Gran Vía,Floor 2,,,,no,600.19,4,EUR,6000000032,dry,1998-01-02
+Jennifer,Thomas,jennifer.thomas38@outlook.com,yes,yes,+34 662 679 798,,ES,Spain,Community of Madrid,CO,Madrid,79621,157 Rua Augusta,Floor 4,,,vip,no,519.29,3,EUR,6000000033,sensitive,
+Zoe,Wilson,zoe.wilson59@outlook.com,yes,no,,,BE,Belgium,,,Brussels,98815,151 Rue de Rivoli,Apt 41,,,newsletter,no,364.36,2,EUR,6000000034,normal,1976-07-28
+Fatima,Martinez,fatima.martinez31@yahoo.com,no,no,+34 612 949 774,,ES,Spain,Andalusia,AN,Seville,48696,200 Hauptstraße,Apt 4,,,wholesale,no,269.36,1,EUR,6000000035,dry,1981-04-21
+Giulia,Wilson,giulia.wilson87@protonmail.com,no,no,+34 692 140 416,,ES,Spain,Community of Madrid,CO,Madrid,92242,188 Passeig de Gràcia,Apt 6,,,wholesale,no,516.82,1,EUR,6000000036,,
+Giulia,González,giulia.gonzález70@outlook.com,yes,no,,,IT,Italy,,,Rome,43681,87 Rua Augusta,,,,loyal-customer,no,595.85,8,EUR,6000000037,dry,1977-11-24
+Ava,Weber,ava.weber12@yahoo.com,yes,no,+34 657 788 866,,ES,Spain,Andalusia,AN,Málaga,69609,96 Calle Gran Vía,Floor 4,,,newsletter,no,443.57,10,EUR,6000000038,oily,2000-09-11
+Monika,Miller,monika.miller83@gmail.com,no,yes,+34 624 243 146,,ES,Spain,Andalusia,AN,Seville,63516,25 Passeig de Gràcia,Floor 3,,,newsletter,no,616.14,5,EUR,6000000039,normal,
+Petra,Andersson,petra.andersson76@protonmail.com,yes,no,+34 688 517 386,,ES,Spain,Region of Murcia,RE,Murcia,74139,114 Passeig de Gràcia,Apt 24,,,vip,no,40.61,6,EUR,6000000040,sensitive,1990-06-02
+Ava,Taylor,ava.taylor25@gmail.com,yes,yes,+34 691 711 121,,ES,Spain,Region of Murcia,RE,Murcia,94109,145 Passeig de Gràcia,,,,vip,no,51.86,6,EUR,6000000041,dry,
+Léa,Martin,lea.martin36@hotmail.com,no,yes,+34 624 776 987,,ES,Spain,Valencian Community,VA,Valencia,32871,151 Rue de Rivoli,Apt 2,,,loyal-customer,no,36.24,1,EUR,6000000042,oily,
+Mia,López,mia.lópez96@gmail.com,yes,yes,,,GB,United Kingdom,,,London,77271,158 Calle Gran Vía,Floor 5,,,wholesale,no,394.01,8,GBP,6000000043,,1971-08-28
+Ava,Johansson,ava.johansson88@gmail.com,no,yes,,,PT,Portugal,,,Lisbon,19632,17 Passeig de Gràcia,Floor 6,,,wholesale,no,586.54,6,EUR,6000000044,sensitive,1984-09-20
+Grace,Martinez,grace.martinez90@gmail.com,yes,yes,+34 662 447 947,,ES,Spain,Basque Country,BA,Bilbao,39949,81 Via Roma,Apt 21,,,,no,305.70,7,EUR,6000000045,dry,1985-02-03
+Laura,Garcia,laura.garcia56@gmail.com,yes,no,+34 681 675 437,,ES,Spain,Aragon,AR,Zaragoza,86869,193 Via Roma,Apt 47,,,loyal-customer,no,442.11,7,EUR,6000000046,sensitive,
+Julia,Hansen,julia.hansen28@hotmail.com,yes,no,,,IT,Italy,,,Rome,55890,147 Passeig de Gràcia,Apt 28,,,,no,552.59,6,EUR,6000000047,oily,
+Clara,Schmidt,clara.schmidt45@gmail.com,yes,no,+34 618 245 858,,ES,Spain,Aragon,AR,Zaragoza,62531,136 Passeig de Gràcia,Floor 7,,,,no,418.90,1,EUR,6000000048,combination,
+Clara,Müller,clara.müller73@icloud.com,yes,no,+34 616 790 183,,ES,Spain,Community of Madrid,CO,Madrid,90981,156 Via Roma,,,,newsletter,no,191.42,11,EUR,6000000049,sensitive,
+Grace,López,grace.lópez37@protonmail.com,no,yes,+34 638 504 713,,ES,Spain,Region of Murcia,RE,Murcia,15952,197 Passeig de Gràcia,Apt 49,,,loyal-customer,no,54.51,4,EUR,6000000050,combination,
+Amira,Johansson,amira.johansson23@hotmail.com,no,no,+34 681 953 784,,ES,Spain,Region of Murcia,RE,Murcia,75570,11 Via Roma,,,,newsletter,no,527.91,2,EUR,6000000051,combination,1988-07-23
+Mia,Rossi,mia.rossi15@yahoo.com,yes,yes,+34 668 951 806,,ES,Spain,Community of Madrid,CO,Madrid,91018,63 Via Roma,,,,newsletter,no,599.45,2,EUR,6000000052,normal,1993-06-08
+Ashley,Johnson,ashley.johnson10@icloud.com,no,yes,+34 654 844 938,,ES,Spain,Andalusia,AN,Málaga,55793,38 Rue de Rivoli,,,,vip,no,426.63,3,EUR,6000000053,,
+Amira,Larsson,amira.larsson97@icloud.com,no,no,,,PT,Portugal,,,Lisbon,83989,81 Passeig de Gràcia,Floor 2,,,loyal-customer,no,425.08,10,EUR,6000000054,normal,1995-05-19
+Isabelle,Fischer,isabelle.fischer65@gmail.com,yes,no,+34 657 951 393,,ES,Spain,Basque Country,BA,Bilbao,17456,130 Via Roma,Floor 1,,,wholesale,no,68.34,2,EUR,6000000055,sensitive,1980-10-16
+Yasmin,Smith,yasmin.smith8@yahoo.com,yes,yes,,,AT,Austria,,,Vienna,21053,182 Via Roma,Apt 29,,,,no,337.87,3,EUR,6000000056,combination,1982-07-25
+Ashley,Thomas,ashley.thomas81@protonmail.com,yes,yes,+34 696 495 390,,ES,Spain,Andalusia,AN,Seville,83133,86 Calle Gran Vía,Apt 38,,,wholesale,no,178.76,11,EUR,6000000057,combination,1992-11-13
+Alice,Garcia,alice.garcia40@icloud.com,no,no,,,DE,Germany,,,Berlin,26750,24 Hauptstraße,Apt 43,,,,no,442.17,12,EUR,6000000058,oily,
+Marta,Jones,marta.jones44@yahoo.com,yes,no,,,AT,Austria,,,Vienna,30308,190 High Street,,,,wholesale,no,68.61,2,EUR,6000000059,sensitive,
+Sara,Williams,sara.williams89@icloud.com,no,no,+34 656 792 836,,ES,Spain,Basque Country,BA,Bilbao,63852,193 Hauptstraße,,,,wholesale,no,169.64,8,EUR,6000000060,combination,1995-08-27
+Giulia,Weber,giulia.weber87@icloud.com,yes,yes,,,GB,United Kingdom,,,London,60052,155 Passeig de Gràcia,Floor 1,,,vip,no,336.83,7,GBP,6000000061,combination,1973-12-28
+Lena,López,lena.lópez37@gmail.com,yes,no,+34 628 950 547,,ES,Spain,Basque Country,BA,Bilbao,77286,7 Via Roma,Apt 4,,,newsletter,no,77.78,4,EUR,6000000062,dry,
+Laura,Weber,laura.weber29@gmail.com,yes,yes,,,IT,Italy,,,Rome,95191,74 Rua Augusta,Floor 3,,,vip,no,231.23,3,EUR,6000000063,normal,1998-02-01
+Ingrid,Jones,ingrid.jones20@icloud.com,yes,no,,,GB,United Kingdom,,,London,41147,164 Rua Augusta,,,,vip,no,209.73,1,GBP,6000000064,oily,1985-10-18
+Emma,Hansen,emma.hansen74@hotmail.com,yes,yes,+34 655 346 684,,ES,Spain,Basque Country,BA,Bilbao,90584,135 Rue de Rivoli,Floor 1,,,,no,282.44,11,EUR,6000000065,normal,
+Olivia,Weber,olivia.weber33@protonmail.com,yes,yes,,,DE,Germany,,,Berlin,55193,198 High Street,,,,,no,171.91,11,EUR,6000000066,oily,
+Ashley,Williams,ashley.williams88@yahoo.com,no,yes,+34 618 833 894,,ES,Spain,Valencian Community,VA,Valencia,27675,12 Rua Augusta,Apt 13,,,loyal-customer,no,614.47,1,EUR,6000000067,combination,1996-09-16
+Ingrid,Dubois,ingrid.dubois97@protonmail.com,yes,no,+34 693 439 379,,ES,Spain,Andalusia,AN,Seville,16265,191 Via Roma,,,,newsletter,no,98.42,6,EUR,6000000068,normal,1981-09-09
+Laura,Johansson,laura.johansson11@yahoo.com,no,no,+34 620 435 776,,ES,Spain,Andalusia,AN,Seville,23447,110 Passeig de Gràcia,Apt 45,,,wholesale,no,206.25,8,EUR,6000000069,normal,
+Madison,Johansson,madison.johansson36@protonmail.com,yes,yes,+34 656 625 920,,ES,Spain,Region of Murcia,RE,Murcia,63242,156 Hauptstraße,,,,,no,492.44,3,EUR,6000000070,oily,
+Hannah,Weber,hannah.weber50@icloud.com,no,no,+34 657 480 554,,ES,Spain,Community of Madrid,CO,Madrid,68972,94 Via Roma,,,,vip,no,500.74,10,EUR,6000000071,oily,
+Marta,Nielsen,marta.nielsen67@yahoo.com,yes,no,,,GB,United Kingdom,,,London,68493,126 Passeig de Gràcia,,,,loyal-customer,no,155.18,10,GBP,6000000072,normal,
+Lily,Garcia,lily.garcia88@outlook.com,no,no,+34 647 407 971,,ES,Spain,Catalonia,CA,Barcelona,81063,45 Rua Augusta,,,,,no,119.23,12,EUR,6000000073,dry,1977-08-01
+Hannah,Weber,hannah.weber60@icloud.com,no,no,,,BE,Belgium,,,Brussels,18617,135 Via Roma,,,,,no,214.85,12,EUR,6000000074,dry,1990-02-15
+Zoe,Fischer,zoe.fischer17@icloud.com,yes,no,+34 625 630 256,,ES,Spain,Basque Country,BA,Bilbao,17263,58 Rue de Rivoli,,,,loyal-customer,no,211.60,3,EUR,6000000075,combination,
+Katja,Taylor,katja.taylor17@protonmail.com,no,no,+34 692 272 706,,ES,Spain,Andalusia,AN,Málaga,75873,160 Hauptstraße,,,,vip,no,613.21,3,EUR,6000000076,oily,
+Nina,Wilson,nina.wilson84@hotmail.com,no,yes,+34 690 658 396,,ES,Spain,Region of Murcia,RE,Murcia,75278,176 Via Roma,,,,newsletter,no,424.40,5,EUR,6000000077,,
+Lily,Andersson,lily.andersson62@yahoo.com,yes,no,+34 650 851 981,,ES,Spain,Aragon,AR,Zaragoza,50970,132 High Street,,,,vip,no,237.58,7,EUR,6000000078,normal,
+Lily,Davis,lily.davis19@gmail.com,yes,no,,,SE,Sweden,,,Stockholm,90658,185 Rue de Rivoli,Floor 3,,,loyal-customer,no,283.42,3,SEK,6000000079,sensitive,
+Clara,Nielsen,clara.nielsen3@gmail.com,no,no,+34 637 697 461,,ES,Spain,Andalusia,AN,Málaga,41552,168 Hauptstraße,,,,newsletter,no,50.65,5,EUR,6000000080,oily,
+Ingrid,Weber,ingrid.weber98@yahoo.com,yes,no,+34 681 299 471,,ES,Spain,Basque Country,BA,Bilbao,84747,116 Rua Augusta,,,,newsletter,no,368.53,2,EUR,6000000081,dry,1982-06-26
+Ashley,Weber,ashley.weber97@hotmail.com,no,no,+34 615 146 139,,ES,Spain,Andalusia,AN,Málaga,75546,117 Passeig de Gràcia,Apt 39,,,newsletter,no,106.33,6,EUR,6000000082,sensitive,
+Ava,Ferrari,ava.ferrari76@outlook.com,no,no,+34 612 477 439,,ES,Spain,Aragon,AR,Zaragoza,72245,186 Rua Augusta,Floor 1,,,wholesale,no,444.50,7,EUR,6000000083,combination,1995-10-19
+Anna,Thomas,anna.thomas75@yahoo.com,no,no,+34 658 251 941,,ES,Spain,Aragon,AR,Zaragoza,91230,29 Passeig de Gràcia,Apt 2,,,wholesale,no,448.86,1,EUR,6000000084,normal,
+Elena,Andersson,elena.andersson65@icloud.com,no,no,,,FR,France,,,Paris,28098,123 High Street,,,,loyal-customer,no,346.77,9,EUR,6000000085,normal,1980-09-12
+Ingrid,Petersen,ingrid.petersen25@hotmail.com,no,no,+34 646 821 312,,ES,Spain,Andalusia,AN,Seville,49008,90 High Street,Apt 47,,,loyal-customer,no,454.85,8,EUR,6000000086,oily,1987-07-13
+Madison,Smith,madison.smith38@gmail.com,no,no,+34 693 362 865,,ES,Spain,Catalonia,CA,Barcelona,67983,144 Hauptstraße,,,,wholesale,no,321.82,4,EUR,6000000087,sensitive,1977-04-02
+Lena,Miller,lena.miller82@hotmail.com,yes,no,+34 622 797 889,,ES,Spain,Basque Country,BA,Bilbao,71918,168 Via Roma,Apt 31,,,vip,no,106.60,9,EUR,6000000088,combination,
+Isabelle,Garcia,isabelle.garcia84@icloud.com,no,yes,,,FR,France,,,Paris,14888,10 Rua Augusta,,,,newsletter,no,595.33,3,EUR,6000000089,,1999-05-02
+Sophie,Ferrari,sophie.ferrari73@icloud.com,yes,no,+34 679 636 605,,ES,Spain,Andalusia,AN,Seville,94058,70 Passeig de Gràcia,,,,wholesale,no,580.23,3,EUR,6000000090,,
+Ingrid,Williams,ingrid.williams2@protonmail.com,yes,no,+34 632 725 976,,ES,Spain,Aragon,AR,Zaragoza,35318,84 Calle Gran Vía,,,,newsletter,no,422.40,7,EUR,6000000091,dry,
+Nora,Martin,nora.martin34@yahoo.com,yes,yes,,,FR,France,,,Paris,53204,67 Hauptstraße,,,,wholesale,no,210.23,12,EUR,6000000092,,
+Clara,Johnson,clara.johnson52@protonmail.com,no,no,,,GB,United Kingdom,,,London,25389,57 Passeig de Gràcia,,,,loyal-customer,no,422.39,5,GBP,6000000093,normal,1989-06-14
+Katja,Petersen,katja.petersen97@icloud.com,yes,no,+34 620 638 557,,ES,Spain,Region of Murcia,RE,Murcia,88094,29 Calle Gran Vía,,,,,no,352.75,6,EUR,6000000094,dry,
+Lena,Nilsson,lena.nilsson15@protonmail.com,no,no,+34 675 556 928,,ES,Spain,Aragon,AR,Zaragoza,21919,117 High Street,Apt 4,,,wholesale,no,55.05,3,EUR,6000000095,,
+Ingrid,Martin,ingrid.martin96@hotmail.com,yes,no,+34 679 161 170,,ES,Spain,Basque Country,BA,Bilbao,18357,105 Passeig de Gràcia,Floor 3,,,,no,641.27,8,EUR,6000000096,combination,1982-08-28
+Olivia,Becker,olivia.becker11@protonmail.com,no,no,,,NL,Netherlands,,,Amsterdam,25549,33 Hauptstraße,,,,newsletter,no,132.44,9,EUR,6000000097,combination,
+Petra,Johansson,petra.johansson69@yahoo.com,yes,no,+34 645 293 996,,ES,Spain,Andalusia,AN,Málaga,30332,108 High Street,,,,,no,476.77,2,EUR,6000000098,dry,
+Tanja,Dubois,tanja.dubois58@icloud.com,yes,yes,,,FR,France,,,Paris,62725,36 High Street,Apt 19,,,vip,no,296.55,9,EUR,6000000099,sensitive,1991-06-08
+Clara,Smith,clara.smith85@icloud.com,yes,no,+34 681 705 852,,ES,Spain,Andalusia,AN,Seville,17989,143 Via Roma,Floor 6,,,,no,594.29,11,EUR,6000000100,sensitive,
+Mia,Andersson,mia.andersson20@outlook.com,yes,no,,,FR,France,,,Paris,72065,37 Rua Augusta,Floor 1,,,loyal-customer,no,171.81,4,EUR,6000000101,normal,1974-07-08
+Ingrid,Jones,ingrid.jones43@protonmail.com,yes,no,,,IT,Italy,,,Rome,22119,97 Hauptstraße,,,,,no,357.45,4,EUR,6000000102,dry,1988-12-22
+Katja,Jones,katja.jones62@hotmail.com,yes,yes,,,SE,Sweden,,,Stockholm,12009,192 Rua Augusta,,,,,no,153.44,4,SEK,6000000103,normal,1987-06-25
+Rosa,Becker,rosa.becker60@icloud.com,yes,no,+34 673 577 200,,ES,Spain,Valencian Community,VA,Valencia,77215,53 Rue de Rivoli,,,,newsletter,no,525.77,12,EUR,6000000104,sensitive,1993-03-01
+Ingrid,Andersson,ingrid.andersson38@hotmail.com,yes,no,+34 641 611 663,,ES,Spain,Valencian Community,VA,Valencia,84683,196 Rua Augusta,Floor 8,,,loyal-customer,no,432.40,11,EUR,6000000105,dry,1981-03-05
+Petra,Nielsen,petra.nielsen24@icloud.com,no,yes,+34 695 149 882,,ES,Spain,Catalonia,CA,Barcelona,19742,18 Hauptstraße,,,,,no,24.02,3,EUR,6000000106,sensitive,
+Isabelle,Petersen,isabelle.petersen85@yahoo.com,yes,yes,+34 611 117 642,,ES,Spain,Andalusia,AN,Málaga,63914,129 Rua Augusta,,,,loyal-customer,no,474.98,9,EUR,6000000107,oily,1986-03-08
+Giulia,Wilson,giulia.wilson46@outlook.com,yes,no,+34 668 678 349,,ES,Spain,Basque Country,BA,Bilbao,63218,21 Hauptstraße,,,,loyal-customer,no,643.85,4,EUR,6000000108,normal,
+Katja,Petersen,katja.petersen8@protonmail.com,no,yes,+34 665 760 903,,ES,Spain,Community of Madrid,CO,Madrid,75517,59 Passeig de Gràcia,Apt 45,,,wholesale,no,228.70,2,EUR,6000000109,oily,1991-05-18
+Nina,Dubois,nina.dubois23@outlook.com,yes,no,+34 619 406 266,,ES,Spain,Aragon,AR,Zaragoza,62205,139 Rue de Rivoli,,,,newsletter,no,375.29,10,EUR,6000000110,sensitive,1981-01-04
+Grace,Miller,grace.miller10@outlook.com,yes,yes,+34 667 602 333,,ES,Spain,Catalonia,CA,Barcelona,45825,175 High Street,,,,newsletter,no,244.16,7,EUR,6000000111,sensitive,
+Nora,Robert,nora.robert11@outlook.com,yes,yes,+34 629 857 498,,ES,Spain,Region of Murcia,RE,Murcia,93086,79 Via Roma,,,,,no,219.51,2,EUR,6000000112,dry,
+Grace,Nilsson,grace.nilsson72@icloud.com,yes,yes,+34 680 195 711,,ES,Spain,Catalonia,CA,Barcelona,56388,75 Via Roma,,,,newsletter,no,396.77,6,EUR,6000000113,sensitive,1991-07-06
+Alice,Taylor,alice.taylor39@outlook.com,yes,no,+34 645 531 406,,ES,Spain,Catalonia,CA,Barcelona,66973,64 Hauptstraße,,,,loyal-customer,no,325.07,2,EUR,6000000114,normal,
+Clara,Martin,clara.martin51@outlook.com,yes,yes,+34 693 708 239,,ES,Spain,Basque Country,BA,Bilbao,66441,123 Rue de Rivoli,Apt 12,,,,no,209.27,10,EUR,6000000115,combination,1990-08-19
+Nora,Müller,nora.müller49@outlook.com,yes,no,+34 635 706 658,,ES,Spain,Community of Madrid,CO,Madrid,83905,119 Hauptstraße,Apt 14,,,,no,133.35,9,EUR,6000000116,,
+Mia,Nielsen,mia.nielsen18@protonmail.com,yes,no,+34 664 908 486,,ES,Spain,Valencian Community,VA,Valencia,30203,103 High Street,,,,newsletter,no,66.60,10,EUR,6000000117,combination,1995-09-20
+Laura,Martinez,laura.martinez99@hotmail.com,yes,yes,+34 682 760 793,,ES,Spain,Region of Murcia,RE,Murcia,15806,3 Calle Gran Vía,,,,newsletter,no,427.45,6,EUR,6000000118,normal,
+Zoe,Hansen,zoe.hansen20@outlook.com,yes,no,+34 620 218 951,,ES,Spain,Community of Madrid,CO,Madrid,64522,88 Via Roma,Apt 14,,,loyal-customer,no,612.63,3,EUR,6000000119,normal,
+Lily,Müller,lily.müller9@outlook.com,no,no,+34 692 211 793,,ES,Spain,Community of Madrid,CO,Madrid,54967,45 High Street,Floor 6,,,vip,no,524.03,12,EUR,6000000120,normal,
+Ava,Williams,ava.williams24@protonmail.com,yes,yes,+34 635 560 706,,ES,Spain,Catalonia,CA,Barcelona,90492,53 Rue de Rivoli,,,,,no,290.62,1,EUR,6000000121,sensitive,
+Jennifer,Brown,jennifer.brown59@gmail.com,no,no,,,NL,Netherlands,,,Amsterdam,79168,157 Via Roma,Apt 38,,,wholesale,no,628.53,6,EUR,6000000122,combination,1989-03-27
+Clara,Garcia,clara.garcia87@hotmail.com,yes,no,+34 633 482 810,,ES,Spain,Valencian Community,VA,Valencia,25328,36 High Street,,,,newsletter,no,109.06,7,EUR,6000000123,normal,1992-11-06
+Katja,Johnson,katja.johnson63@outlook.com,yes,yes,+34 689 154 986,,ES,Spain,Andalusia,AN,Seville,69113,50 Rua Augusta,Floor 8,,,newsletter,no,246.19,1,EUR,6000000124,,
+Lily,Nielsen,lily.nielsen22@gmail.com,yes,no,+34 638 650 395,,ES,Spain,Andalusia,AN,Seville,46025,198 Rua Augusta,,,,wholesale,no,125.97,8,EUR,6000000125,combination,1996-06-18
+Chloe,Nilsson,chloe.nilsson70@hotmail.com,yes,no,,,FR,France,,,Paris,95678,68 Rue de Rivoli,,,,,no,493.35,5,EUR,6000000126,dry,
+Vera,Fischer,vera.fischer91@icloud.com,yes,no,+34 636 924 160,,ES,Spain,Aragon,AR,Zaragoza,37082,138 Passeig de Gràcia,Apt 21,,,loyal-customer,no,379.15,9,EUR,6000000127,sensitive,
+Yasmin,Martinez,yasmin.martinez18@yahoo.com,yes,yes,,,NL,Netherlands,,,Amsterdam,26631,183 Rue de Rivoli,Floor 7,,,vip,no,461.90,3,EUR,6000000128,dry,1978-11-14
+Olivia,Nilsson,olivia.nilsson10@protonmail.com,yes,no,+34 698 998 477,,ES,Spain,Andalusia,AN,Málaga,46467,1 Rua Augusta,Floor 2,,,loyal-customer,no,306.46,8,EUR,6000000129,,1981-02-26
+Petra,Hoffman,petra.hoffman28@yahoo.com,yes,no,+34 653 660 691,,ES,Spain,Valencian Community,VA,Valencia,47171,196 Calle Gran Vía,Floor 2,,,loyal-customer,no,102.27,8,EUR,6000000130,oily,
+Sara,Nilsson,sara.nilsson59@gmail.com,yes,no,,,AT,Austria,,,Vienna,27290,24 Hauptstraße,,,,vip,no,575.75,5,EUR,6000000131,combination,1990-03-02
+Ava,Ferrari,ava.ferrari93@protonmail.com,yes,no,+34 610 318 588,,ES,Spain,Region of Murcia,RE,Murcia,22475,175 Via Roma,Apt 1,,,vip,no,69.10,10,EUR,6000000132,oily,1983-12-05
+Fatima,Robert,fatima.robert30@yahoo.com,no,no,,,DE,Germany,,,Berlin,23526,199 Rua Augusta,,,,vip,no,217.41,5,EUR,6000000133,oily,1970-10-21
+Sara,Nilsson,sara.nilsson45@protonmail.com,no,yes,,,FR,France,,,Paris,63963,26 Passeig de Gràcia,Floor 2,,,vip,no,408.13,8,EUR,6000000134,combination,1980-03-08
+Lucia,Garcia,lucia.garcia32@icloud.com,no,no,+34 648 310 630,,ES,Spain,Catalonia,CA,Barcelona,96298,76 Hauptstraße,Floor 4,,,,no,402.36,4,EUR,6000000135,normal,
+Amira,Robert,amira.robert68@gmail.com,yes,yes,+34 663 474 659,,ES,Spain,Community of Madrid,CO,Madrid,84498,151 Calle Gran Vía,,,,,no,450.25,8,EUR,6000000136,oily,2000-07-17
+Rosa,Hansen,rosa.hansen99@yahoo.com,no,yes,+34 678 650 730,,ES,Spain,Basque Country,BA,Bilbao,93956,131 Passeig de Gràcia,Floor 6,,,loyal-customer,no,116.19,2,EUR,6000000137,sensitive,1996-11-22
+Marie,Ferrari,marie.ferrari90@yahoo.com,yes,no,+34 624 564 726,,ES,Spain,Valencian Community,VA,Valencia,66948,169 Hauptstraße,,,,,no,403.56,5,EUR,6000000138,,
+Sophie,Johnson,sophie.johnson64@outlook.com,yes,no,+34 625 889 130,,ES,Spain,Basque Country,BA,Bilbao,45227,17 Rue de Rivoli,Floor 2,,,loyal-customer,no,231.06,7,EUR,6000000139,normal,1971-08-28
+Nina,Johnson,nina.johnson48@hotmail.com,yes,no,,,BE,Belgium,,,Brussels,98358,1 Calle Gran Vía,,,,,no,475.35,4,EUR,6000000140,normal,
+Léa,Williams,lea.williams5@icloud.com,yes,no,+34 650 377 945,,ES,Spain,Andalusia,AN,Seville,64559,173 Calle Gran Vía,,,,,no,69.07,6,EUR,6000000141,normal,
+Zoe,Rossi,zoe.rossi40@outlook.com,no,yes,+34 635 398 677,,ES,Spain,Andalusia,AN,Málaga,58354,119 Rue de Rivoli,,,,wholesale,no,514.24,12,EUR,6000000142,,1994-04-05
+Sophie,Andersson,sophie.andersson4@hotmail.com,no,no,,,IT,Italy,,,Rome,11257,189 Hauptstraße,,,,,no,619.12,1,EUR,6000000143,sensitive,1983-08-02
+Léa,Taylor,lea.taylor12@gmail.com,no,no,+34 668 865 186,,ES,Spain,Basque Country,BA,Bilbao,58823,101 Calle Gran Vía,Floor 1,,,vip,no,385.89,9,EUR,6000000144,,1977-05-09
+Jennifer,Hoffman,jennifer.hoffman90@protonmail.com,yes,yes,+34 619 307 239,,ES,Spain,Basque Country,BA,Bilbao,40619,28 Passeig de Gràcia,Apt 29,,,,no,511.36,10,EUR,6000000145,normal,
+Madison,Jones,madison.jones58@outlook.com,yes,no,,,NL,Netherlands,,,Amsterdam,21851,179 High Street,Apt 3,,,loyal-customer,no,119.30,11,EUR,6000000146,dry,
+Nora,Fischer,nora.fischer51@icloud.com,no,yes,+34 613 514 975,,ES,Spain,Andalusia,AN,Seville,32789,25 Via Roma,,,,wholesale,no,304.89,12,EUR,6000000147,oily,
+Anna,González,anna.gonzález26@yahoo.com,no,yes,+34 620 696 700,,ES,Spain,Aragon,AR,Zaragoza,94500,51 Hauptstraße,,,,,no,183.06,2,EUR,6000000148,combination,
+Zoe,Thomas,zoe.thomas22@icloud.com,no,no,+34 658 799 536,,ES,Spain,Basque Country,BA,Bilbao,13864,72 Via Roma,,,,vip,no,128.87,4,EUR,6000000149,,
+Mia,Petersen,mia.petersen8@gmail.com,yes,no,+34 692 916 638,,ES,Spain,Community of Madrid,CO,Madrid,36143,183 Rue de Rivoli,Apt 31,,,,no,176.96,9,EUR,6000000150,sensitive,1982-05-06
+Emma,Müller,emma.müller77@hotmail.com,yes,yes,+34 677 466 885,,ES,Spain,Catalonia,CA,Barcelona,71824,64 Hauptstraße,,,,vip,no,387.91,4,EUR,6000000151,dry,1995-07-12
+Marta,Williams,marta.williams31@icloud.com,no,yes,+34 613 820 817,,ES,Spain,Region of Murcia,RE,Murcia,87537,145 Passeig de Gràcia,,,,wholesale,no,241.56,10,EUR,6000000152,normal,
+Isabelle,Miller,isabelle.miller78@hotmail.com,no,no,+34 688 306 925,,ES,Spain,Andalusia,AN,Málaga,53481,16 Calle Gran Vía,,,,vip,no,102.21,12,EUR,6000000153,sensitive,2000-02-12
+Ava,Martinez,ava.martinez44@outlook.com,yes,no,,,AT,Austria,,,Vienna,67261,45 Hauptstraße,,,,,no,518.86,8,EUR,6000000154,,1975-07-10
+Rosa,González,rosa.gonzález23@protonmail.com,no,yes,,,SE,Sweden,,,Stockholm,61327,155 Rue de Rivoli,,,,,no,555.98,10,SEK,6000000155,normal,
+Marie,Davis,marie.davis45@outlook.com,no,no,,,BE,Belgium,,,Brussels,21629,86 Via Roma,,,,,no,537.65,11,EUR,6000000156,dry,1981-05-26
+Julia,Martin,julia.martin7@yahoo.com,no,no,+34 662 604 487,,ES,Spain,Basque Country,BA,Bilbao,31802,148 Hauptstraße,,,,,no,241.28,7,EUR,6000000157,normal,
+Chloe,Rossi,chloe.rossi3@outlook.com,yes,no,+34 658 264 849,,ES,Spain,Catalonia,CA,Barcelona,32296,158 Via Roma,Floor 1,,,loyal-customer,no,67.25,2,EUR,6000000158,,
+Grace,Johnson,grace.johnson7@gmail.com,yes,no,,,AT,Austria,,,Vienna,63645,68 Hauptstraße,,,,,no,459.23,12,EUR,6000000159,oily,
+Nina,Nielsen,nina.nielsen20@gmail.com,yes,yes,+34 694 740 714,,ES,Spain,Basque Country,BA,Bilbao,48607,44 Hauptstraße,Floor 2,,,,no,322.61,2,EUR,6000000160,oily,
+Ava,Petersen,ava.petersen63@protonmail.com,yes,no,+34 633 479 490,,ES,Spain,Region of Murcia,RE,Murcia,60793,113 Via Roma,Apt 17,,,,no,252.72,8,EUR,6000000161,sensitive,
+Julia,Garcia,julia.garcia86@outlook.com,no,no,+34 659 938 635,,ES,Spain,Valencian Community,VA,Valencia,17993,147 Passeig de Gràcia,,,,,no,283.74,9,EUR,6000000162,normal,1992-01-17
+Nina,Smith,nina.smith16@yahoo.com,yes,no,,,AT,Austria,,,Vienna,35260,112 Passeig de Gràcia,Apt 41,,,,no,99.50,7,EUR,6000000163,combination,1999-02-03
+Olivia,Hoffman,olivia.hoffman71@outlook.com,no,no,+34 699 738 701,,ES,Spain,Andalusia,AN,Málaga,11620,39 Passeig de Gràcia,,,,,no,349.21,7,EUR,6000000164,sensitive,1995-05-28
+Petra,Fischer,petra.fischer53@outlook.com,no,no,+34 670 138 276,,ES,Spain,Andalusia,AN,Málaga,89817,175 Hauptstraße,Floor 1,,,wholesale,no,193.51,3,EUR,6000000165,combination,1971-12-16
+Lucia,Weber,lucia.weber3@outlook.com,yes,no,+34 699 801 200,,ES,Spain,Andalusia,AN,Seville,74437,191 Via Roma,Apt 50,,,vip,no,632.67,4,EUR,6000000166,,
+Laura,Brown,laura.brown57@hotmail.com,no,no,+34 657 940 157,,ES,Spain,Andalusia,AN,Málaga,77698,182 High Street,,,,,no,344.62,3,EUR,6000000167,dry,
+Giulia,Thomas,giulia.thomas32@gmail.com,yes,no,,,PT,Portugal,,,Lisbon,36097,163 Calle Gran Vía,,,,wholesale,no,192.61,8,EUR,6000000168,combination,
+Lily,Williams,lily.williams61@icloud.com,yes,no,+34 698 192 391,,ES,Spain,Community of Madrid,CO,Madrid,43903,200 Passeig de Gràcia,,,,vip,no,37.29,1,EUR,6000000169,combination,1986-01-28
+Sophie,Petersen,sophie.petersen17@protonmail.com,no,no,,,DE,Germany,,,Berlin,39329,165 Rue de Rivoli,Apt 28,,,,no,179.01,5,EUR,6000000170,normal,
+Zoe,Ferrari,zoe.ferrari87@icloud.com,no,no,+34 694 963 959,,ES,Spain,Community of Madrid,CO,Madrid,77045,73 Rue de Rivoli,Floor 2,,,wholesale,no,255.76,11,EUR,6000000171,oily,
+Lucia,Müller,lucia.müller36@outlook.com,yes,no,+34 617 924 977,,ES,Spain,Community of Madrid,CO,Madrid,41496,82 Hauptstraße,Floor 1,,,newsletter,no,525.49,10,EUR,6000000172,combination,
+Mia,Hoffman,mia.hoffman50@protonmail.com,no,no,+34 634 451 843,,ES,Spain,Region of Murcia,RE,Murcia,84978,122 Hauptstraße,,,,wholesale,no,469.42,11,EUR,6000000173,,1975-05-04
+Fatima,González,fatima.gonzález95@outlook.com,no,no,,,BE,Belgium,,,Brussels,95778,79 Via Roma,Apt 22,,,vip,no,76.26,6,EUR,6000000174,sensitive,
+Camille,Petersen,camille.petersen7@protonmail.com,yes,no,,,BE,Belgium,,,Brussels,75598,77 Via Roma,,,,newsletter,no,95.48,11,EUR,6000000175,dry,
+Nina,Larsson,nina.larsson19@outlook.com,yes,yes,+34 632 420 749,,ES,Spain,Andalusia,AN,Málaga,92710,195 Rua Augusta,Floor 3,,,loyal-customer,no,56.55,8,EUR,6000000176,oily,
+Grace,Johansson,grace.johansson52@yahoo.com,yes,yes,+34 635 848 482,,ES,Spain,Catalonia,CA,Barcelona,79963,5 Hauptstraße,,,,wholesale,no,618.54,6,EUR,6000000177,,1979-03-04
+Olivia,Hansen,olivia.hansen76@outlook.com,yes,no,,,IT,Italy,,,Rome,49085,153 High Street,,,,,no,617.53,8,EUR,6000000178,combination,1985-06-25
+Giulia,Johnson,giulia.johnson52@gmail.com,yes,no,+34 637 851 122,,ES,Spain,Region of Murcia,RE,Murcia,27197,183 Hauptstraße,Apt 3,,,,no,391.51,3,EUR,6000000179,sensitive,1989-01-22
+Julia,Bernard,julia.bernard7@protonmail.com,yes,no,+34 680 358 585,,ES,Spain,Basque Country,BA,Bilbao,26199,162 Calle Gran Vía,,,,,no,462.18,4,EUR,6000000180,,1989-10-23
+Alice,Andersson,alice.andersson14@icloud.com,yes,yes,+34 673 303 723,,ES,Spain,Community of Madrid,CO,Madrid,23928,92 Hauptstraße,,,,wholesale,no,145.84,5,EUR,6000000181,oily,1999-04-23
+Fatima,Schmidt,fatima.schmidt31@gmail.com,no,yes,+34 683 785 605,,ES,Spain,Catalonia,CA,Barcelona,24474,186 Hauptstraße,,,,wholesale,no,113.96,2,EUR,6000000182,normal,1979-05-15
+Isabelle,Martinez,isabelle.martinez23@gmail.com,yes,yes,,,DE,Germany,,,Berlin,50987,3 Rua Augusta,Apt 9,,,,no,288.38,2,EUR,6000000183,combination,2000-10-09
+Laura,Weber,laura.weber44@hotmail.com,yes,no,+34 644 955 494,,ES,Spain,Basque Country,BA,Bilbao,69839,43 Calle Gran Vía,,,,newsletter,no,454.64,8,EUR,6000000184,oily,
+Vera,Petersen,vera.petersen73@protonmail.com,yes,no,+34 688 129 983,,ES,Spain,Aragon,AR,Zaragoza,57002,125 Calle Gran Vía,,,,vip,no,451.21,12,EUR,6000000185,oily,
+Jennifer,Martin,jennifer.martin91@protonmail.com,no,yes,,,NL,Netherlands,,,Amsterdam,78039,111 Hauptstraße,Floor 4,,,wholesale,no,349.56,12,EUR,6000000186,combination,1990-07-05
+Katja,Thomas,katja.thomas2@protonmail.com,no,no,,,NL,Netherlands,,,Amsterdam,74990,62 Rue de Rivoli,,,,newsletter,no,567.73,2,EUR,6000000187,sensitive,1982-04-03
+Zoe,Nilsson,zoe.nilsson74@yahoo.com,yes,yes,+34 673 863 769,,ES,Spain,Basque Country,BA,Bilbao,25559,143 High Street,Apt 1,,,newsletter,no,31.19,7,EUR,6000000188,sensitive,1990-11-15
+Ashley,Weber,ashley.weber7@hotmail.com,yes,yes,+34 686 584 833,,ES,Spain,Aragon,AR,Zaragoza,91232,25 Rua Augusta,,,,newsletter,no,434.02,12,EUR,6000000189,combination,
+Rosa,Weber,rosa.weber90@gmail.com,yes,yes,+34 623 360 725,,ES,Spain,Andalusia,AN,Málaga,63636,118 Rua Augusta,,,,newsletter,no,143.43,2,EUR,6000000190,normal,
+Vera,López,vera.lópez99@yahoo.com,no,no,+34 627 610 104,,ES,Spain,Aragon,AR,Zaragoza,76086,150 Via Roma,,,,wholesale,no,354.13,1,EUR,6000000191,,1973-07-22
+Tanja,Müller,tanja.müller65@yahoo.com,no,no,,,PT,Portugal,,,Lisbon,42537,35 Passeig de Gràcia,Apt 27,,,loyal-customer,no,192.37,6,EUR,6000000192,,1987-11-07
+Giulia,Jones,giulia.jones80@protonmail.com,no,no,+34 626 827 765,,ES,Spain,Andalusia,AN,Seville,98129,178 Hauptstraße,Apt 21,,,wholesale,no,634.36,3,EUR,6000000193,sensitive,
+Nina,Andersson,nina.andersson87@protonmail.com,yes,yes,,,DE,Germany,,,Berlin,78515,172 Calle Gran Vía,,,,vip,no,87.08,7,EUR,6000000194,combination,1974-01-23
+Rosa,Jones,rosa.jones97@icloud.com,yes,no,,,DE,Germany,,,Berlin,23432,58 Hauptstraße,,,,,no,408.15,11,EUR,6000000195,sensitive,1995-12-10
+Isabelle,Becker,isabelle.becker50@yahoo.com,no,no,+34 635 735 989,,ES,Spain,Catalonia,CA,Barcelona,42943,181 Hauptstraße,,,,vip,no,511.98,8,EUR,6000000196,,1979-08-06
+Marie,Williams,marie.williams23@protonmail.com,yes,no,+34 681 370 233,,ES,Spain,Catalonia,CA,Barcelona,46583,120 Hauptstraße,,,,,no,121.39,5,EUR,6000000197,combination,1994-11-20
+Clara,Nielsen,clara.nielsen74@icloud.com,yes,yes,,,GB,United Kingdom,,,London,51662,130 Passeig de Gràcia,,,,wholesale,no,351.00,3,GBP,6000000198,combination,
+Elena,Schmidt,elena.schmidt43@outlook.com,yes,yes,,,SE,Sweden,,,Stockholm,91039,30 Hauptstraße,,,,,no,354.21,9,SEK,6000000199,,1989-04-02
+Jennifer,Becker,jennifer.becker15@yahoo.com,no,no,+34 676 941 888,,ES,Spain,Region of Murcia,RE,Murcia,13238,12 Rue de Rivoli,Apt 42,,,newsletter,no,256.22,9,EUR,6000000200,sensitive,
+Julia,Johnson,julia.johnson99@icloud.com,no,yes,+34 690 892 318,,ES,Spain,Catalonia,CA,Barcelona,97862,138 Rua Augusta,,,,,no,564.92,7,EUR,6000000201,,1970-08-23
+Ashley,Dubois,ashley.dubois12@gmail.com,yes,no,,,DE,Germany,,,Berlin,83149,100 Via Roma,Floor 7,,,loyal-customer,no,64.38,4,EUR,6000000202,combination,
+Camille,Martin,camille.martin83@protonmail.com,no,no,+34 655 614 208,,ES,Spain,Aragon,AR,Zaragoza,19514,23 Rue de Rivoli,Floor 8,,,loyal-customer,no,202.60,11,EUR,6000000203,normal,1970-08-06
+Petra,Miller,petra.miller18@protonmail.com,no,no,+34 628 405 793,,ES,Spain,Andalusia,AN,Seville,93105,3 High Street,,,,,no,578.80,12,EUR,6000000204,oily,
+Tanja,Hoffman,tanja.hoffman69@icloud.com,yes,yes,+34 637 522 761,,ES,Spain,Valencian Community,VA,Valencia,55069,57 High Street,,,,vip,no,556.42,3,EUR,6000000205,dry,1988-01-28
+Katja,Larsson,katja.larsson83@icloud.com,yes,yes,+34 622 302 843,,ES,Spain,Region of Murcia,RE,Murcia,42858,172 Hauptstraße,Apt 16,,,loyal-customer,no,385.78,6,EUR,6000000206,sensitive,
+Giulia,Müller,giulia.müller63@yahoo.com,no,yes,+34 629 679 680,,ES,Spain,Region of Murcia,RE,Murcia,86568,2 Rue de Rivoli,Floor 4,,,newsletter,no,249.63,6,EUR,6000000207,combination,1974-11-24
+Ashley,Petersen,ashley.petersen60@yahoo.com,yes,no,+34 632 761 721,,ES,Spain,Andalusia,AN,Málaga,24264,51 Rue de Rivoli,,,,vip,no,71.64,5,EUR,6000000208,oily,1990-01-27
+Vera,Hoffman,vera.hoffman99@icloud.com,yes,yes,+34 679 583 769,,ES,Spain,Aragon,AR,Zaragoza,81233,198 High Street,,,,newsletter,no,508.37,6,EUR,6000000209,normal,1972-07-12
+Yasmin,Martin,yasmin.martin85@hotmail.com,no,no,+34 632 679 679,,ES,Spain,Community of Madrid,CO,Madrid,30869,124 Rue de Rivoli,Floor 4,,,,no,435.43,3,EUR,6000000210,dry,
+Hannah,Miller,hannah.miller6@protonmail.com,no,yes,,,BE,Belgium,,,Brussels,57349,167 Rue de Rivoli,Apt 7,,,,no,264.50,8,EUR,6000000211,sensitive,1975-07-21
+Olivia,Weber,olivia.weber76@protonmail.com,no,no,+34 676 515 461,,ES,Spain,Valencian Community,VA,Valencia,39215,155 Calle Gran Vía,Floor 3,,,newsletter,no,534.86,6,EUR,6000000212,dry,
+Yasmin,Taylor,yasmin.taylor28@hotmail.com,yes,no,+34 694 335 524,,ES,Spain,Andalusia,AN,Seville,25509,173 Via Roma,,,,,no,531.04,12,EUR,6000000213,,1970-04-02
+Alice,Johnson,alice.johnson18@protonmail.com,no,no,+34 643 284 629,,ES,Spain,Community of Madrid,CO,Madrid,31802,5 Hauptstraße,,,,wholesale,no,623.69,10,EUR,6000000214,dry,
+Fatima,Petersen,fatima.petersen22@hotmail.com,no,no,+34 633 738 775,,ES,Spain,Community of Madrid,CO,Madrid,86368,88 Via Roma,,,,,no,341.81,3,EUR,6000000215,normal,
+Julia,Bernard,julia.bernard26@icloud.com,no,yes,+34 687 198 281,,ES,Spain,Basque Country,BA,Bilbao,29603,137 High Street,,,,wholesale,no,319.80,10,EUR,6000000216,normal,1998-10-18
+Sophie,Johansson,sophie.johansson67@yahoo.com,yes,no,+34 639 921 593,,ES,Spain,Region of Murcia,RE,Murcia,66224,190 Rua Augusta,Floor 2,,,loyal-customer,no,517.42,7,EUR,6000000217,dry,
+Anna,Garcia,anna.garcia37@icloud.com,yes,yes,+34 683 635 220,,ES,Spain,Valencian Community,VA,Valencia,10932,177 Rua Augusta,Apt 21,,,,no,347.45,7,EUR,6000000218,oily,
+Vera,Wilson,vera.wilson34@icloud.com,no,no,+34 697 506 873,,ES,Spain,Basque Country,BA,Bilbao,46118,46 Rue de Rivoli,Apt 36,,,wholesale,no,148.33,9,EUR,6000000219,combination,1994-12-13
+Alice,López,alice.lópez96@hotmail.com,no,no,,,SE,Sweden,,,Stockholm,23143,158 Hauptstraße,,,,loyal-customer,no,155.11,7,SEK,6000000220,normal,1970-02-27
+Léa,Petersen,lea.petersen77@yahoo.com,yes,no,+34 620 723 138,,ES,Spain,Valencian Community,VA,Valencia,58606,134 Rue de Rivoli,,,,wholesale,no,476.43,7,EUR,6000000221,,
+Sophie,Brown,sophie.brown85@icloud.com,yes,yes,+34 675 628 815,,ES,Spain,Catalonia,CA,Barcelona,88579,93 Passeig de Gràcia,,,,,no,165.95,3,EUR,6000000222,oily,1994-07-12
+Ava,Hoffman,ava.hoffman76@hotmail.com,no,no,+34 680 391 843,,ES,Spain,Region of Murcia,RE,Murcia,21818,71 Passeig de Gràcia,Floor 4,,,loyal-customer,no,542.75,10,EUR,6000000223,normal,1978-03-14
+Yasmin,Martinez,yasmin.martinez72@gmail.com,yes,no,+34 675 363 997,,ES,Spain,Andalusia,AN,Seville,25336,114 Via Roma,,,,loyal-customer,no,358.88,10,EUR,6000000224,combination,1984-11-15
+Vera,Bernard,vera.bernard62@gmail.com,yes,no,+34 696 818 335,,ES,Spain,Basque Country,BA,Bilbao,38885,138 Calle Gran Vía,,,,loyal-customer,no,524.10,7,EUR,6000000225,combination,
+Ashley,Robert,ashley.robert71@hotmail.com,yes,no,+34 644 287 864,,ES,Spain,Andalusia,AN,Seville,85197,52 Passeig de Gràcia,Apt 48,,,newsletter,no,450.36,4,EUR,6000000226,dry,
+Nora,Fischer,nora.fischer20@gmail.com,yes,no,+34 673 728 106,,ES,Spain,Region of Murcia,RE,Murcia,96956,96 High Street,Apt 21,,,,no,501.47,9,EUR,6000000227,normal,
+Yasmin,Taylor,yasmin.taylor51@hotmail.com,yes,yes,+34 671 653 133,,ES,Spain,Andalusia,AN,Málaga,65466,118 Calle Gran Vía,Apt 45,,,,no,336.56,7,EUR,6000000228,,
+Elena,Becker,elena.becker75@gmail.com,yes,no,+34 633 661 369,,ES,Spain,Aragon,AR,Zaragoza,44039,94 Passeig de Gràcia,,,,wholesale,no,169.40,8,EUR,6000000229,normal,1981-06-28
+Ava,Taylor,ava.taylor58@hotmail.com,no,yes,+34 644 923 341,,ES,Spain,Region of Murcia,RE,Murcia,23090,190 Passeig de Gràcia,,,,vip,no,369.86,7,EUR,6000000230,normal,
+Lena,Müller,lena.müller63@outlook.com,no,yes,,,NL,Netherlands,,,Amsterdam,16253,56 Rua Augusta,,,,vip,no,270.99,12,EUR,6000000231,normal,1978-06-12
+Katja,Wilson,katja.wilson45@gmail.com,yes,yes,+34 687 303 690,,ES,Spain,Andalusia,AN,Seville,99074,200 Rue de Rivoli,Floor 6,,,wholesale,no,382.81,11,EUR,6000000232,,
+Laura,Becker,laura.becker79@outlook.com,no,no,,,SE,Sweden,,,Stockholm,31964,157 High Street,,,,newsletter,no,423.57,6,SEK,6000000233,dry,
+Jennifer,Müller,jennifer.müller84@outlook.com,no,no,+34 666 899 983,,ES,Spain,Region of Murcia,RE,Murcia,45553,116 Via Roma,,,,wholesale,no,611.42,12,EUR,6000000234,dry,1991-05-24
+Laura,Jones,laura.jones22@yahoo.com,yes,yes,+34 680 155 126,,ES,Spain,Catalonia,CA,Barcelona,72021,68 High Street,Floor 2,,,,no,505.69,9,EUR,6000000235,combination,
+Rosa,Nilsson,rosa.nilsson81@hotmail.com,no,no,,,IT,Italy,,,Rome,13744,120 Rua Augusta,Floor 5,,,loyal-customer,no,42.15,6,EUR,6000000236,dry,1992-09-06
+Vera,Larsson,vera.larsson81@protonmail.com,no,no,+34 649 455 593,,ES,Spain,Region of Murcia,RE,Murcia,79964,94 Via Roma,Apt 17,,,newsletter,no,359.99,2,EUR,6000000237,oily,
+Alice,Fischer,alice.fischer37@yahoo.com,no,no,,,PT,Portugal,,,Lisbon,72530,60 Rua Augusta,,,,loyal-customer,no,208.75,7,EUR,6000000238,normal,1983-07-08
+Sara,Becker,sara.becker49@hotmail.com,yes,no,+34 676 882 919,,ES,Spain,Basque Country,BA,Bilbao,41399,73 Hauptstraße,Floor 5,,,,no,593.27,12,EUR,6000000239,dry,1975-03-10
+Camille,Larsson,camille.larsson80@yahoo.com,no,yes,+34 651 119 255,,ES,Spain,Aragon,AR,Zaragoza,34613,27 Rue de Rivoli,Floor 3,,,,no,51.27,9,EUR,6000000240,,
+Laura,Smith,laura.smith2@yahoo.com,yes,yes,+34 657 574 813,,ES,Spain,Basque Country,BA,Bilbao,75325,15 Rue de Rivoli,,,,,no,518.60,6,EUR,6000000241,sensitive,
+Giulia,Wilson,giulia.wilson49@gmail.com,no,no,+34 641 855 134,,ES,Spain,Valencian Community,VA,Valencia,68059,171 Passeig de Gràcia,Apt 31,,,,no,145.48,12,EUR,6000000242,combination,
+Chloe,López,chloe.lópez33@yahoo.com,yes,yes,+34 695 323 215,,ES,Spain,Andalusia,AN,Seville,16827,43 Rua Augusta,Floor 2,,,loyal-customer,no,168.66,7,EUR,6000000243,dry,
+Chloe,Petersen,chloe.petersen89@icloud.com,yes,no,,,GB,United Kingdom,,,London,42600,87 Rua Augusta,,,,,no,119.35,2,GBP,6000000244,combination,1992-09-26
+Julia,González,julia.gonzález63@hotmail.com,no,yes,,,DE,Germany,,,Berlin,55523,6 Hauptstraße,,,,,no,527.48,8,EUR,6000000245,combination,1985-12-15
+Katja,Rossi,katja.rossi70@protonmail.com,yes,yes,+34 654 431 849,,ES,Spain,Aragon,AR,Zaragoza,81253,18 High Street,Apt 10,,,wholesale,no,315.09,10,EUR,6000000246,combination,1984-01-25
+Yasmin,Becker,yasmin.becker94@hotmail.com,no,no,,,NL,Netherlands,,,Amsterdam,91290,138 Rua Augusta,Floor 4,,,,no,170.44,12,EUR,6000000247,sensitive,
+Rosa,Müller,rosa.müller53@protonmail.com,yes,yes,+34 618 144 955,,ES,Spain,Community of Madrid,CO,Madrid,96362,28 Via Roma,,,,,no,610.81,3,EUR,6000000248,sensitive,1982-11-16
+Lena,Wilson,lena.wilson7@outlook.com,no,no,+34 636 771 603,,ES,Spain,Region of Murcia,RE,Murcia,11715,16 Rue de Rivoli,Apt 36,,,newsletter,no,604.89,2,EUR,6000000249,,
+Monika,Taylor,monika.taylor68@gmail.com,yes,yes,+34 676 199 203,,ES,Spain,Catalonia,CA,Barcelona,38298,50 High Street,,,,newsletter,no,476.86,9,EUR,6000000250,sensitive,1983-12-04
+Nina,Fischer,nina.fischer87@yahoo.com,yes,no,+34 680 511 616,,ES,Spain,Community of Madrid,CO,Madrid,33644,114 Rue de Rivoli,Apt 21,,,wholesale,no,232.63,3,EUR,6000000251,normal,1983-12-11
+Tanja,Davis,tanja.davis73@icloud.com,yes,no,,,GB,United Kingdom,,,London,43303,1 Hauptstraße,,,,newsletter,no,246.81,8,GBP,6000000252,sensitive,
+Clara,Martin,clara.martin39@hotmail.com,yes,yes,+34 680 623 669,,ES,Spain,Catalonia,CA,Barcelona,46170,10 Via Roma,,,,vip,no,379.52,10,EUR,6000000253,combination,
+Vera,Davis,vera.davis30@outlook.com,yes,no,+34 637 851 179,,ES,Spain,Aragon,AR,Zaragoza,84588,177 Hauptstraße,Apt 37,,,vip,no,475.86,8,EUR,6000000254,oily,1988-07-03
+Isabelle,Schmidt,isabelle.schmidt45@yahoo.com,yes,no,,,NL,Netherlands,,,Amsterdam,39716,200 Hauptstraße,Apt 25,,,,no,491.04,10,EUR,6000000255,sensitive,
+Petra,Smith,petra.smith42@icloud.com,yes,no,+34 667 870 709,,ES,Spain,Catalonia,CA,Barcelona,61495,75 Rua Augusta,,,,vip,no,382.41,2,EUR,6000000256,combination,
+Nina,Thomas,nina.thomas71@yahoo.com,yes,no,+34 699 233 880,,ES,Spain,Basque Country,BA,Bilbao,66949,102 Hauptstraße,,,,vip,no,104.97,9,EUR,6000000257,dry,
+Grace,Müller,grace.müller88@icloud.com,yes,yes,+34 656 456 295,,ES,Spain,Region of Murcia,RE,Murcia,65514,198 Rue de Rivoli,Floor 6,,,,no,222.07,10,EUR,6000000258,sensitive,
+Chloe,Miller,chloe.miller26@protonmail.com,yes,no,,,GB,United Kingdom,,,London,21247,38 Rua Augusta,Apt 19,,,vip,no,90.79,1,GBP,6000000259,,1979-08-16
+Emma,Schmidt,emma.schmidt27@protonmail.com,yes,no,+34 680 594 737,,ES,Spain,Aragon,AR,Zaragoza,43902,172 Calle Gran Vía,Apt 25,,,,no,479.85,3,EUR,6000000260,dry,
+Giulia,Taylor,giulia.taylor7@yahoo.com,yes,no,+34 694 972 775,,ES,Spain,Basque Country,BA,Bilbao,45561,167 Via Roma,,,,,no,246.94,2,EUR,6000000261,combination,
+Tanja,Garcia,tanja.garcia24@hotmail.com,yes,no,+34 615 353 642,,ES,Spain,Aragon,AR,Zaragoza,12816,41 Calle Gran Vía,Apt 23,,,newsletter,no,212.10,8,EUR,6000000262,,
+Yasmin,Taylor,yasmin.taylor8@protonmail.com,yes,yes,,,BE,Belgium,,,Brussels,13862,88 Via Roma,,,,vip,no,614.81,5,EUR,6000000263,,
+Monika,Miller,monika.miller54@hotmail.com,yes,yes,,,AT,Austria,,,Vienna,89346,168 Passeig de Gràcia,,,,vip,no,227.45,9,EUR,6000000264,combination,1998-09-05
+Grace,Smith,grace.smith84@icloud.com,yes,yes,+34 625 288 425,,ES,Spain,Catalonia,CA,Barcelona,79856,196 Rue de Rivoli,Apt 27,,,,no,548.90,3,EUR,6000000265,normal,1996-11-24
+Lucia,Smith,lucia.smith25@gmail.com,yes,yes,+34 688 373 720,,ES,Spain,Catalonia,CA,Barcelona,90213,60 Hauptstraße,,,,wholesale,no,377.24,4,EUR,6000000266,,1974-09-28
+Tanja,Petersen,tanja.petersen92@protonmail.com,yes,yes,,,NL,Netherlands,,,Amsterdam,74414,9 Via Roma,Apt 49,,,vip,no,318.52,3,EUR,6000000267,normal,
+Giulia,Jones,giulia.jones9@hotmail.com,no,no,+34 668 352 537,,ES,Spain,Andalusia,AN,Málaga,52584,98 Hauptstraße,,,,wholesale,no,275.07,1,EUR,6000000268,sensitive,
+Zoe,Dubois,zoe.dubois32@icloud.com,no,no,+34 676 883 745,,ES,Spain,Catalonia,CA,Barcelona,60777,102 Rue de Rivoli,Floor 5,,,loyal-customer,no,626.43,4,EUR,6000000269,dry,
+Monika,Thomas,monika.thomas89@icloud.com,yes,yes,,,IT,Italy,,,Rome,69204,200 High Street,Floor 3,,,,no,76.98,9,EUR,6000000270,normal,
+Emma,Williams,emma.williams59@icloud.com,yes,yes,+34 698 764 828,,ES,Spain,Catalonia,CA,Barcelona,52477,24 Calle Gran Vía,Apt 46,,,,no,521.79,12,EUR,6000000271,oily,1982-12-26
+Yasmin,Johnson,yasmin.johnson49@icloud.com,yes,yes,,,GB,United Kingdom,,,London,53934,38 Passeig de Gràcia,Floor 1,,,vip,no,376.26,11,GBP,6000000272,combination,
+Lily,Rossi,lily.rossi81@hotmail.com,yes,no,,,SE,Sweden,,,Stockholm,10463,128 Rua Augusta,Floor 1,,,,no,412.21,5,SEK,6000000273,dry,
+Fatima,Larsson,fatima.larsson53@yahoo.com,no,yes,+34 680 384 734,,ES,Spain,Aragon,AR,Zaragoza,42075,38 Calle Gran Vía,,,,,no,416.04,4,EUR,6000000274,dry,1991-10-27
+Tanja,Ferrari,tanja.ferrari43@gmail.com,yes,no,+34 630 788 391,,ES,Spain,Basque Country,BA,Bilbao,33363,147 Rua Augusta,Floor 3,,,,no,404.99,12,EUR,6000000275,,1999-01-03
+Clara,Müller,clara.müller48@yahoo.com,yes,no,,,IT,Italy,,,Rome,18509,71 Rue de Rivoli,,,,,no,204.48,3,EUR,6000000276,,
+Isabelle,Martinez,isabelle.martinez74@protonmail.com,yes,no,+34 646 537 723,,ES,Spain,Region of Murcia,RE,Murcia,89269,160 Rue de Rivoli,Floor 8,,,wholesale,no,554.11,5,EUR,6000000277,normal,1998-10-08
+Rosa,Brown,rosa.brown1@gmail.com,yes,no,+34 636 918 730,,ES,Spain,Aragon,AR,Zaragoza,25456,90 High Street,,,,,no,649.36,7,EUR,6000000278,,
+Rosa,Wilson,rosa.wilson9@outlook.com,no,no,+34 624 802 441,,ES,Spain,Aragon,AR,Zaragoza,10803,8 Rua Augusta,Apt 12,,,wholesale,no,235.06,12,EUR,6000000279,combination,1985-08-26
+Chloe,González,chloe.gonzález62@hotmail.com,no,yes,,,BE,Belgium,,,Brussels,70616,134 Rue de Rivoli,,,,,no,513.91,7,EUR,6000000280,dry,1980-06-03
+Léa,Taylor,lea.taylor4@outlook.com,no,no,+34 683 720 498,,ES,Spain,Andalusia,AN,Málaga,31753,81 Hauptstraße,Floor 5,,,loyal-customer,no,138.05,2,EUR,6000000281,oily,
+Nora,Weber,nora.weber58@outlook.com,no,no,+34 657 903 138,,ES,Spain,Andalusia,AN,Seville,24710,7 Rua Augusta,,,,newsletter,no,510.01,2,EUR,6000000282,combination,1993-09-10
+Jennifer,Smith,jennifer.smith99@gmail.com,yes,yes,+34 659 830 985,,ES,Spain,Region of Murcia,RE,Murcia,70210,176 Rua Augusta,Apt 39,,,loyal-customer,no,349.08,1,EUR,6000000283,normal,1973-09-25
+Clara,Bernard,clara.bernard74@outlook.com,yes,no,+34 645 645 426,,ES,Spain,Valencian Community,VA,Valencia,47560,39 Passeig de Gràcia,,,,,no,506.86,11,EUR,6000000284,sensitive,1973-04-18
+Madison,Müller,madison.müller35@hotmail.com,no,yes,+34 649 727 446,,ES,Spain,Valencian Community,VA,Valencia,19337,121 Hauptstraße,Floor 2,,,vip,no,360.56,1,EUR,6000000285,oily,
+Ava,Williams,ava.williams91@icloud.com,no,no,+34 635 830 876,,ES,Spain,Andalusia,AN,Seville,53559,146 Passeig de Gràcia,,,,,no,442.65,9,EUR,6000000286,normal,
+Zoe,Petersen,zoe.petersen30@hotmail.com,no,no,+34 660 287 816,,ES,Spain,Valencian Community,VA,Valencia,57638,125 Calle Gran Vía,,,,loyal-customer,no,597.88,6,EUR,6000000287,combination,
+Sara,Rossi,sara.rossi99@outlook.com,no,no,+34 651 669 765,,ES,Spain,Community of Madrid,CO,Madrid,24022,103 High Street,,,,wholesale,no,64.68,5,EUR,6000000288,sensitive,
+Fatima,Becker,fatima.becker9@outlook.com,no,no,+34 682 906 450,,ES,Spain,Aragon,AR,Zaragoza,67062,172 Calle Gran Vía,,,,vip,no,363.05,4,EUR,6000000289,sensitive,1980-09-04
+Lily,Williams,lily.williams40@yahoo.com,no,yes,+34 658 435 606,,ES,Spain,Community of Madrid,CO,Madrid,88172,36 High Street,,,,,no,426.34,1,EUR,6000000290,,
+Petra,Rossi,petra.rossi50@icloud.com,yes,no,+34 648 683 913,,ES,Spain,Valencian Community,VA,Valencia,51497,89 Calle Gran Vía,Floor 1,,,newsletter,no,595.32,5,EUR,6000000291,dry,1971-06-18
+Isabelle,Martin,isabelle.martin91@icloud.com,yes,no,,,NL,Netherlands,,,Amsterdam,14087,161 Rue de Rivoli,Floor 7,,,wholesale,no,168.20,12,EUR,6000000292,normal,
+Elena,Williams,elena.williams61@hotmail.com,no,yes,+34 663 257 395,,ES,Spain,Basque Country,BA,Bilbao,57223,3 Calle Gran Vía,,,,vip,no,648.40,11,EUR,6000000293,,1991-07-05
+Laura,González,laura.gonzález83@yahoo.com,no,no,+34 689 284 565,,ES,Spain,Aragon,AR,Zaragoza,65797,91 Passeig de Gràcia,,,,newsletter,no,340.93,9,EUR,6000000294,sensitive,
+Nora,Hansen,nora.hansen35@yahoo.com,yes,no,,,AT,Austria,,,Vienna,84468,124 Hauptstraße,Apt 6,,,,no,324.46,6,EUR,6000000295,normal,1986-10-03
+Nora,Petersen,nora.petersen81@protonmail.com,no,no,+34 649 727 154,,ES,Spain,Aragon,AR,Zaragoza,85973,117 High Street,Floor 6,,,,no,589.26,9,EUR,6000000296,combination,1995-05-10
+Sara,Dubois,sara.dubois89@icloud.com,no,yes,,,GB,United Kingdom,,,London,44136,147 Calle Gran Vía,,,,wholesale,no,58.69,8,GBP,6000000297,combination,
+Alice,Hansen,alice.hansen10@outlook.com,yes,no,+34 642 114 859,,ES,Spain,Aragon,AR,Zaragoza,46073,39 Hauptstraße,,,,wholesale,no,90.28,3,EUR,6000000298,combination,1977-08-06
+Lena,Dubois,lena.dubois44@gmail.com,no,yes,,,PT,Portugal,,,Lisbon,30204,170 Via Roma,,,,newsletter,no,547.70,7,EUR,6000000299,sensitive,1981-01-21
+Ingrid,López,ingrid.lópez7@hotmail.com,yes,no,+34 678 339 488,,ES,Spain,Andalusia,AN,Málaga,72425,38 High Street,Apt 28,,,newsletter,no,450.61,7,EUR,6000000300,normal,
+Jennifer,Dubois,jennifer.dubois13@icloud.com,yes,no,+34 644 443 376,,ES,Spain,Aragon,AR,Zaragoza,95467,150 Via Roma,,,,loyal-customer,no,188.27,2,EUR,6000000301,sensitive,
+Marta,Müller,marta.müller71@gmail.com,yes,no,+34 677 206 801,,ES,Spain,Catalonia,CA,Barcelona,22805,65 Passeig de Gràcia,,,,,no,300.94,4,EUR,6000000302,oily,1991-04-20
+Camille,López,camille.lópez12@icloud.com,yes,no,+34 682 922 289,,ES,Spain,Region of Murcia,RE,Murcia,94922,76 Via Roma,Floor 2,,,vip,no,584.48,12,EUR,6000000303,combination,1992-11-25
+Jennifer,Wilson,jennifer.wilson21@gmail.com,yes,no,+34 617 364 932,,ES,Spain,Basque Country,BA,Bilbao,53601,52 High Street,Floor 3,,,,no,186.74,8,EUR,6000000304,oily,
+Grace,Jones,grace.jones79@protonmail.com,yes,yes,+34 614 174 172,,ES,Spain,Region of Murcia,RE,Murcia,23538,128 Passeig de Gràcia,,,,newsletter,no,379.95,5,EUR,6000000305,,
+Léa,Schmidt,lea.schmidt51@icloud.com,no,yes,+34 671 546 513,,ES,Spain,Region of Murcia,RE,Murcia,74314,1 Via Roma,,,,wholesale,no,551.75,2,EUR,6000000306,sensitive,1981-06-22
+Clara,Hoffman,clara.hoffman8@protonmail.com,yes,yes,+34 620 961 570,,ES,Spain,Andalusia,AN,Málaga,54572,46 High Street,,,,,no,499.09,5,EUR,6000000307,combination,1998-02-21
+Madison,Nielsen,madison.nielsen11@protonmail.com,no,no,+34 634 125 837,,ES,Spain,Valencian Community,VA,Valencia,14679,17 Rua Augusta,Floor 5,,,newsletter,no,647.72,4,EUR,6000000308,sensitive,1995-08-01
+Chloe,Schmidt,chloe.schmidt8@outlook.com,yes,no,+34 695 635 569,,ES,Spain,Community of Madrid,CO,Madrid,95701,149 Passeig de Gràcia,,,,vip,no,612.26,9,EUR,6000000309,normal,1985-10-02
+Nora,González,nora.gonzález2@hotmail.com,yes,yes,,,IT,Italy,,,Rome,22752,28 Calle Gran Vía,,,,wholesale,no,307.40,3,EUR,6000000310,dry,
+Ava,Müller,ava.müller16@protonmail.com,yes,no,,,IT,Italy,,,Rome,37948,17 Calle Gran Vía,Floor 3,,,vip,no,501.46,10,EUR,6000000311,dry,1987-03-15
+Nora,Dubois,nora.dubois18@gmail.com,yes,no,+34 620 106 107,,ES,Spain,Catalonia,CA,Barcelona,73827,152 Rue de Rivoli,,,,,no,133.03,2,EUR,6000000312,dry,
+Lucia,Nilsson,lucia.nilsson53@hotmail.com,no,no,+34 633 834 611,,ES,Spain,Region of Murcia,RE,Murcia,88154,90 Via Roma,,,,,no,405.59,2,EUR,6000000313,oily,1973-10-12
+Petra,Hansen,petra.hansen29@yahoo.com,yes,yes,+34 629 801 964,,ES,Spain,Catalonia,CA,Barcelona,24769,41 Hauptstraße,Apt 3,,,newsletter,no,630.20,8,EUR,6000000314,combination,
+Ingrid,Schmidt,ingrid.schmidt79@yahoo.com,yes,no,,,FR,France,,,Paris,80432,30 Calle Gran Vía,Apt 16,,,newsletter,no,130.81,1,EUR,6000000315,normal,
+Jennifer,Miller,jennifer.miller15@outlook.com,yes,yes,+34 635 484 325,,ES,Spain,Valencian Community,VA,Valencia,64079,112 Passeig de Gràcia,,,,newsletter,no,66.32,10,EUR,6000000316,normal,
+Zoe,Brown,zoe.brown81@outlook.com,yes,no,+34 698 682 161,,ES,Spain,Andalusia,AN,Seville,14206,108 Passeig de Gràcia,,,,newsletter,no,196.78,2,EUR,6000000317,combination,1995-11-20
+Sara,Miller,sara.miller12@yahoo.com,yes,no,+34 645 114 847,,ES,Spain,Aragon,AR,Zaragoza,70655,112 High Street,,,,vip,no,289.71,4,EUR,6000000318,normal,1971-08-24
+Yasmin,Dubois,yasmin.dubois55@icloud.com,yes,no,,,DE,Germany,,,Berlin,22844,193 Calle Gran Vía,,,,,no,305.04,4,EUR,6000000319,dry,

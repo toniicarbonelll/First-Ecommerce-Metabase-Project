@@ -1,0 +1,6 @@
+docker run --name ecommerce-db-container -p 1235:5432 \
+  -e POSTGRES_USER=acarbone \
+  -e POSTGRES_PASSWORD=mb090995! \
+  -e POSTGRES_DB=ecommerce_db \
+  -v my-ecommerce-volume:/var/lib/postgresql/data \
+  ecommerce-db-image

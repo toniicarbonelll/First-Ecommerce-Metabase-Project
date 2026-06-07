@@ -1,0 +1,16 @@
+Campaign,Campaign ID,Campaign state,Campaign type,Bid strategy type,Budget,Impressions,Clicks,CTR,Avg. CPC,Cost,Conversions,Conv. rate,Cost / conv.,Conv. value,ROAS,Search Impr. share,Search lost IS (budget),Search lost IS (rank),Search Exact match IS
+Velvet Matte Lipstick | Search,10000001,Enabled,Search,Target CPA,$25.00,142800,4940,3.46%,$0.72,"$3,556.80",187,3.79%,$19.02,"$4,114.00",115.67%,62.14%,4.21%,8.30%,71.20%
+Glow Serum | Search,10000002,Enabled,Search,Target ROAS,$30.00,98200,2870,2.92%,$1.21,"$3,472.70",143,4.98%,$24.28,"$6,864.00",197.66%,58.40%,3.10%,9.80%,66.50%
+Hydra-Plump Foundation | Search,10000003,Enabled,Search,Target ROAS,$40.00,187400,5910,3.15%,$0.98,"$5,791.80",241,4.08%,$24.03,"$9,158.00",158.12%,71.20%,2.40%,7.10%,78.30%
+Brow Define Pencil | Search,10000004,Enabled,Search,Maximize clicks,$15.00,67300,1820,2.70%,$0.64,"$1,164.80",68,3.74%,$17.13,"$1,224.00",105.08%,44.80%,8.90%,12.10%,50.20%
+Skincare Bundle | Search,10000005,Enabled,Search,Target CPA,$35.00,203100,6420,3.16%,$1.04,"$6,676.80",298,4.64%,$22.41,"$15,496.00",232.09%,68.30%,3.80%,6.50%,74.10%
+Lip Color Collection | Shopping,10000006,Enabled,Shopping,Target ROAS,$20.00,312400,7810,2.50%,$0.48,"$3,748.80",312,3.99%,$12.02,"$6,396.00",170.61%,54.20%,6.40%,10.80%,60.00%
+Foundation Range | Shopping,10000007,Enabled,Shopping,Target ROAS,$35.00,428700,10240,2.39%,$0.52,"$5,324.80",487,4.76%,$10.93,"$18,506.00",347.54%,63.80%,4.10%,8.20%,69.40%
+All Products | Shopping,10000008,Enabled,Shopping,Maximize conversions,$50.00,591200,14380,2.43%,$0.46,"$6,614.80",634,4.41%,$10.43,"$19,020.00",287.54%,49.60%,7.20%,11.40%,55.30%
+Brand – Lumière & Co | Search,10000009,Enabled,Search,Target impression share,$10.00,54200,3870,7.14%,$0.38,"$1,470.60",198,5.12%,$7.43,"$5,742.00",390.45%,82.40%,1.20%,4.30%,90.10%
+Skincare | Display Remarketing,10000010,Enabled,Display,Target CPA,$18.00,1842000,4210,0.23%,$0.34,"$1,431.40",89,2.11%,$16.08,"$4,094.00",286.01%,--,--,--,--
+Makeup | Display Remarketing,10000011,Enabled,Display,Target CPA,$18.00,2103400,4870,0.23%,$0.32,"$1,558.40",102,2.09%,$15.28,"$2,448.00",157.08%,--,--,--,--
+Spring Sale | Search,10000012,Paused,Search,Target CPA,$30.00,78400,2340,2.98%,$0.88,"$2,059.20",94,4.02%,$21.91,"$2,444.00",118.69%,51.30%,6.80%,10.20%,57.40%
+Eye Products | Search,10000013,Enabled,Search,Maximize conversions,$20.00,112600,3280,2.91%,$0.68,"$2,230.40",127,3.87%,$17.56,"$2,540.00",113.88%,55.70%,5.60%,9.80%,61.20%
+Vitamin C Serum | Search,10000014,Enabled,Search,Target ROAS,$22.00,84100,2410,2.87%,$1.18,"$2,843.80",118,4.90%,$24.10,"$6,608.00",232.37%,60.10%,4.50%,8.20%,67.30%
+New Customer Acquisition | PMax,10000015,Enabled,Performance Max,Maximize conversion value,$60.00,923700,18920,2.05%,$0.74,"$14,000.80",821,4.34%,$17.05,"$27,914.00",199.37%,--,--,--,--

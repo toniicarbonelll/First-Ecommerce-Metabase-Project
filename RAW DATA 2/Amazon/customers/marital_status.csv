@@ -1,0 +1,31 @@
+snapshot_date,marital_status,pct_of_buyers,pct_us_adults_ref,index
+2025-01-01,Single / Never Married,0.189,0.316,0.6
+2025-01-01,Married,0.6085,0.48,1.27
+2025-01-01,Divorced / Separated,0.119,0.114,1.04
+2025-01-01,Widowed,0.0485,0.06,0.81
+2025-01-01,Unknown,0.057,,
+2025-02-01,Single / Never Married,0.1846,0.316,0.58
+2025-02-01,Married,0.5746,0.48,1.2
+2025-02-01,Divorced / Separated,0.1235,0.114,1.08
+2025-02-01,Widowed,0.0482,0.06,0.8
+2025-02-01,Unknown,0.057,,
+2025-03-01,Single / Never Married,0.1871,0.316,0.59
+2025-03-01,Married,0.5924,0.48,1.23
+2025-03-01,Divorced / Separated,0.1162,0.114,1.02
+2025-03-01,Widowed,0.0473,0.06,0.79
+2025-03-01,Unknown,0.057,,
+2025-04-01,Single / Never Married,0.176,0.316,0.56
+2025-04-01,Married,0.6113,0.48,1.27
+2025-04-01,Divorced / Separated,0.1247,0.114,1.09
+2025-04-01,Widowed,0.0493,0.06,0.82
+2025-04-01,Unknown,0.057,,
+2025-05-01,Single / Never Married,0.1802,0.316,0.57
+2025-05-01,Married,0.5701,0.48,1.19
+2025-05-01,Divorced / Separated,0.1247,0.114,1.09
+2025-05-01,Widowed,0.0497,0.06,0.83
+2025-05-01,Unknown,0.057,,
+2025-06-01,Single / Never Married,0.1769,0.316,0.56
+2025-06-01,Married,0.5903,0.48,1.23
+2025-06-01,Divorced / Separated,0.1168,0.114,1.02
+2025-06-01,Widowed,0.049,0.06,0.82
+2025-06-01,Unknown,0.057,,
